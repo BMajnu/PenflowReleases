@@ -1,0 +1,28 @@
+# Penflow AI Word v3.1.0
+
+> Ultra-light 31.1 MB AI Word Processor & Document Studio for Windows (64-bit) and Web (WebGPU/WebGL2), built by TechZone IT (Bangladesh) for flawless Bangla, English, Arabic, Urdu, and Hindi publishing.
+
+## Official Links
+- Official Website: https://penflowai.top/
+- Live Web Studio (Browser App): https://penflowai.top/app/
+- Official GitHub Release Hub & Documentation: https://github.com/BMajnu/PenflowReleases
+- Latest Windows Installer (v3.1.0, 31.1 MB): https://github.com/BMajnu/PenflowReleases/releases/download/v3.1.0/Penflow-AI-Word-Setup-3.1.0.exe
+- Publisher: TechZone IT (Lalmonirhat, Bangladesh) — https://techzoneit.top
+
+## Core Capabilities
+- Flawless Multilingual Typography: Built-in SolaimanLipi, Kalpurush, Nikosh, Siyam Rupali, Hind Siliguri (Bangla), Times New Roman / Caladea / Carlito (English), Amiri (Arabic RTL), Urdu Nastaliq, and Noto Sans Devanagari (Hindi) with zero broken Bangla conjuncts. Web Studio supports installing any custom .ttf/.otf/.ttc/.woff/.woff2 font persistently in browser storage or importing PC installed fonts in 1 click.
+- 54MP Handwritten & Printed Scan OCR: Convert handwritten exam papers, books, and multi-page PDFs into clean editable Microsoft Word (.docx) and print-ready PDF with 0ms instant preview.
+- Exam & Academic Publishing: 2-column Board Exam layouts, borderless 1-row (ক)(খ)(গ)(ঘ) / (a)(b)(c)(d) MCQ sub-columns, editable OMML/LaTeX math equations, built-in SVG Vector Diagram Studio, rich table cell formatting & graphics, Zotero citations, Mail Merge, and 56 master templates.
+- 4 Unified Workspaces: AI Agent Studio, 400% Side-by-Side Compare View, Full Native Word Editor, and Tag-Indexed Document Library with AI Multi-Document PDF Splitter.
+- Flexible AI Execution (Zero Lock-In): 3-Tier Browser Bridge (Flow / Front / Depth on Desktop), BYOK multi-provider API keys (Gemini, OpenAI, Claude, DeepSeek, Groq, Mistral, OpenRouter, Together AI), and 100% offline Ollama on Desktop.
+- 100% Local Privacy Guarantee: Penflow NEVER collects or stores your Google password or account info — everything stays locally on your PC.
+- 15-Step Interactive Bilingual Tutorial with 34 studio-grade human English & Bangla voice narrations.
+- Encrypted .pfd smart project files with instant Windows File Explorer preview (up to 256 MB) and SHA-256 verified Hybrid Auto-Updater.
+
+## Plans & Local Pricing (Bangladesh — BDT)
+- Free: Full local Word Editor + BYOK / Bridge / Offline AI + 10,000 Cloud tokens/day.
+- Basic: ৳300/month (৳3,060/year — 15% off) · 30,000 tokens/day · 1 device.
+- Pro: ৳550/month (৳5,610/year — 15% off) · 100,000 tokens/day · 1 device.
+- Ultra: ৳1,000/month (৳10,200/year — 15% off) · Unlimited tokens/day · 1 device.
+- Enterprise: ৳5,000/month (৳51,000/year — 15% off) · Unlimited tokens/day · 10 devices.
+- Local Payment Gateways: bKash, Nagad, Rocket, Upay, Dutch Bangla Bank LTD, and Bangla QR.

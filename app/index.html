@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <!-- PENFLOW_APP_SEO_START -->
+  <title>Penflow AI Word v3.1.0 — Live Web Studio (Bangla, Arabic &amp; Math AI Word Editor)</title>
+  <meta name="description" content="Launch Penflow AI Word v3.1.0 Live Web Studio directly in your browser. Write, scan, format 2-column Bangla (SolaimanLipi, Kalpurush, Nikosh), Arabic (Amiri), and math documents, install custom fonts, and export to .docx or PDF.">
+  <meta name="keywords" content="Penflow AI Word Web App, Online Bangla Word Processor, SolaimanLipi Online Editor, AI Document Studio Browser, Free Online DOCX PDF Editor, WebAssembly Word Processor">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#070b14">
+  <link rel="canonical" href="https://penflowai.top/app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Penflow AI Word">
+  <meta property="og:url" content="https://penflowai.top/app/">
+  <meta property="og:title" content="Penflow AI Word v3.1.0 — Live Web Studio">
+  <meta property="og:description" content="Full AI Word Processor &amp; Document Studio in your browser with SolaimanLipi, Kalpurush, Amiri, 56 master templates, custom web font installer, and .docx/.pdf export.">
+  <meta property="og:image" content="https://penflowai.top/assets/hero.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Penflow AI Word v3.1.0 — Live Web Studio">
+  <meta name="twitter:description" content="Edit Bangla, English, Arabic &amp; math documents live in your browser with 56 master templates and custom web font installation.">
+  <meta name="twitter:image" content="https://penflowai.top/assets/hero.png">
+  <link rel="icon" type="image/x-icon" href="./penflow.ico">
+  <link rel="icon" type="image/png" sizes="256x256" href="./penflow-256.png">
+  <link rel="apple-touch-icon" sizes="256x256" href="./penflow-256.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Penflow AI Word Live Web Studio",
+  "url": "https://penflowai.top/app/",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any (WebGPU / WebGL2 Browser)",
+  "softwareVersion": "3.1.0",
+  "inLanguage": [
+    "en",
+    "bn",
+    "ar",
+    "ur",
+    "hi"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "BDT"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "TechZone IT",
+    "url": "https://techzoneit.top"
+  }
+}
+  </script>
+  <!-- PENFLOW_APP_SEO_END -->
+  <style>
+    :root {
+      --bg: #070b14;
+      --surface: #0f172a;
+      --border: rgba(148, 163, 184, 0.22);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --cyan: #22d3ee;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    #penflow_canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      outline: none;
+      touch-action: none;
+    }
+    #penflow_loading {
+      position: absolute;
+      inset: 0;
+      z-index: 20;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      background: radial-gradient(circle at 50% 35%, rgba(34, 211, 238, 0.14), transparent 55%), var(--bg);
+      color: var(--text);
+      text-align: center;
+      padding: 24px;
+    }
+    .loader-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: -0.01em;
+    }
+    .loader-brand img {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      box-shadow: 0 8px 24px rgba(34, 211, 238, 0.28);
+    }
+    .loader-bar-wrap {
+      width: min(320px, 78vw);
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.16);
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    .loader-bar {
+      height: 100%;
+      width: 8%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--cyan), #6366f1);
+      transition: width 160ms ease-out;
+    }
+    .loader-status {
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+    .loader-note {
+      font-size: 0.78rem;
+      color: #64748b;
+      max-width: 440px;
+      line-height: 1.5;
+    }
+    .loader-error {
+      display: none;
+      max-width: 480px;
+      padding: 14px 18px;
+      border-radius: 12px;
+      background: rgba(239, 68, 68, 0.12);
+      border: 1px solid rgba(239, 68, 68, 0.35);
+      color: #fecaca;
+      font-size: 0.85rem;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="penflow_canvas" tabindex="0" aria-label="Penflow AI Word Live Web Studio"></canvas>
+  <div id="penflow_loading" role="status" aria-live="polite">
+    <div class="loader-brand">
+      <img src="./penflow-256.png" alt="Penflow AI Word">
+      <span>Penflow AI Word v3.1.0 &middot; Web Studio</span>
+    </div>
+    <div class="loader-bar-wrap">
+      <div class="loader-bar" id="pfLoadBar"></div>
+    </div>
+    <div class="loader-status" id="pfLoadStatus">Starting Penflow AI Word Studio v3.1.0&hellip;</div>
+    <div class="loader-note">Sign in with Google or use your API key to generate, edit, and export Bangla, English, Arabic &amp; math documents directly in your browser.</div>
+    <div class="loader-error" id="pfLoadError"></div>
+  </div>
+
+  <script type="module">
+    import init from './penflow_studio.js?v=3.1.2-mobile-oauth';
+
+    // Prevent browser Save/Print/Open/Find dialogs so Penflow's native editor shortcuts work cleanly.
+    window.addEventListener('keydown', (e) => {
+      if ((e.ctrlKey || e.metaKey) && !e.altKey) {
+        const k = (e.key || '').toLowerCase();
+        if (k === 's' || k === 'p' || k === 'o' || k === 'f' || k === 'h' || k === 'k') {
+          e.preventDefault();
+        }
+      }
+    }, { capture: true });
+
+    // Notify canvas immediately when entering/exiting Browser Fullscreen so layout & toolbar icon update right away.
+    const onFsChange = () => window.dispatchEvent(new Event('resize'));
+    document.addEventListener('fullscreenchange', onFsChange);
+    document.addEventListener('webkitfullscreenchange', onFsChange);
+
+    const bar = document.getElementById('pfLoadBar');
+    const statusEl = document.getElementById('pfLoadStatus');
+    const errorEl = document.getElementById('pfLoadError');
+
+    function showError(msg) {
+      if (statusEl) statusEl.textContent = 'Web Studio could not start in this browser.';
+      if (errorEl) {
+        errorEl.style.display = 'block';
+        errorEl.textContent = msg;
+      }
+      window.parent?.postMessage({ type: 'penflow-studio-error', message: msg }, '*');
+    }
+
+    async function boot() {
+      try {
+        const wasmUrl = new URL('./penflow_studio_bg.wasm?v=3.1.2-mobile-oauth', import.meta.url);
+        const response = await fetch(wasmUrl);
+        if (!response.ok) {
+          throw new Error(`Unable to load studio package (${response.status} ${response.statusText}).`);
+        }
+
+        const total = Number(response.headers.get('content-length') || 0);
+        let moduleSource = response;
+
+        if (response.body && total > 0 && typeof ReadableStream === 'function') {
+          let loaded = 0;
+          const reader = response.body.getReader();
+          const stream = new ReadableStream({
+            async pull(controller) {
+              const { done, value } = await reader.read();
+              if (done) {
+                controller.close();
+                return;
+              }
+              loaded += value.byteLength;
+              const pct = Math.min(96, Math.max(8, Math.round((loaded / total) * 100)));
+              if (bar) bar.style.width = pct + '%';
+              if (statusEl) statusEl.textContent = `Loading Penflow AI Word Studio (${pct}%)…`;
+              controller.enqueue(value);
+            },
+            cancel() {
+              reader.cancel();
+            }
+          });
+          const headers = new Headers(response.headers);
+          if (!headers.get('content-type') || !headers.get('content-type').includes('wasm')) {
+            headers.set('content-type', 'application/wasm');
+          }
+          moduleSource = new Response(stream, { status: response.status, headers });
+        } else {
+          if (bar) bar.style.width = '55%';
+          if (statusEl) statusEl.textContent = 'Initializing Penflow AI Word Studio…';
+        }
+
+        await init({ module_or_path: moduleSource });
+
+        if (bar) bar.style.width = '100%';
+        if (statusEl) statusEl.textContent = 'Launching canvas…';
+
+        const checkReady = () => {
+          const loader = document.getElementById('penflow_loading');
+          if (!loader || loader.style.display === 'none' || loader.hidden) {
+            window.parent?.postMessage({ type: 'penflow-studio-ready' }, '*');
+            return;
+          }
+          requestAnimationFrame(checkReady);
+        };
+        requestAnimationFrame(checkReady);
+      } catch (err) {
+        console.error('Penflow Studio boot error:', err);
+        showError(err && err.message ? err.message : String(err));
+      }
+    }
+
+    boot();
+  </script>
+  <noscript><p style="padding:24px;color:#f1f5f9;">Penflow AI Word Live Web Studio requires JavaScript and WebGPU/WebGL2. <a style="color:#22d3ee;" href="../">Visit the Penflow AI Word homepage</a> or download the 31.1 MB Windows Desktop App.</p></noscript>
+</body>
+</html>

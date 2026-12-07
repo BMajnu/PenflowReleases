@@ -1,0 +1,38 @@
+{
+  "name": "Penflow AI Word — AI Word Processor & Document Studio",
+  "short_name": "Penflow AI Word",
+  "description": "Ultra-light 31.1 MB AI word processor for Windows & Web with flawless Bangla (SolaimanLipi), English, and Arabic typography, 54MP handwritten OCR, 1-row MCQ columns, and 56 master templates.",
+  "start_url": "./app/",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070b14",
+  "theme_color": "#03050a",
+  "lang": "en",
+  "categories": ["productivity", "education", "utilities"],
+  "icons": [
+    {
+      "src": "./assets/penflow-256.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/penflow-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Open Live Web Studio",
+      "short_name": "Web Studio",
+      "url": "./app/"
+    },
+    {
+      "name": "Higher Math Exam Paper Demo",
+      "short_name": "Exam Paper",
+      "url": "./app/?preview=1&template=question-paper"
+    }
+  ]
+}

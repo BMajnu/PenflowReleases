@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://penflowai.top/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://penflowai.top/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://penflowai.top/?lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://penflowai.top/"/>
+    <image:image>
+      <image:loc>https://penflowai.top/assets/hero.png</image:loc>
+      <image:title>Penflow AI Word v3.1.0 Crystal Light Editor — 2-Column Bangla Higher Math Exam Paper</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://penflowai.top/assets/studio_agent.png</image:loc>
+      <image:title>Penflow AI Word v3.1.0 AI Agent Studio and 56 Master Templates</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://penflowai.top/assets/dark.png</image:loc>
+      <image:title>Penflow AI Word v3.1.0 Obsidian Dark Studio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://penflowai.top/assets/layout.png</image:loc>
+      <image:title>Penflow AI Word 2-Column Exam Layout and 1-Row MCQ Sub-Columns</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penflowai.top/app/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://penflowai.top/app/?preview=1&amp;template=question-paper</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://penflowai.top/app/?preview=1&amp;template=lesson-plan</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://penflowai.top/app/?preview=1&amp;template=research-paper</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://penflowai.top/app/?preview=1&amp;template=omr-sheet</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://penflowai.top/llms.txt</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>

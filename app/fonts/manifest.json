@@ -1,0 +1,89 @@
+{
+  "version": "3.1.1",
+  "fonts": [
+    {
+      "file": "SolaimanLipi-Regular.ttf",
+      "family": "SolaimanLipi",
+      "script": "Bangla",
+      "bytes": 280292
+    },
+    {
+      "file": "SolaimanLipi-Bold.ttf",
+      "family": "SolaimanLipi",
+      "script": "Bangla",
+      "bytes": 309668
+    },
+    {
+      "file": "Kalpurush.ttf",
+      "family": "Kalpurush",
+      "script": "Bangla",
+      "bytes": 314592
+    },
+    {
+      "file": "SiyamRupali.ttf",
+      "family": "Siyam Rupali",
+      "script": "Bangla",
+      "bytes": 401040
+    },
+    {
+      "file": "Nikosh.ttf",
+      "family": "Nikosh",
+      "script": "Bangla",
+      "bytes": 795992
+    },
+    {
+      "file": "Caladea-Regular.ttf",
+      "family": "Caladea",
+      "script": "Latin",
+      "bytes": 81600
+    },
+    {
+      "file": "Caladea-Bold.ttf",
+      "family": "Caladea",
+      "script": "Latin",
+      "bytes": 84492
+    },
+    {
+      "file": "Carlito-Regular.ttf",
+      "family": "Carlito",
+      "script": "Latin",
+      "bytes": 628032
+    },
+    {
+      "file": "Carlito-Bold.ttf",
+      "family": "Carlito",
+      "script": "Latin",
+      "bytes": 682468
+    },
+    {
+      "file": "Amiri-Regular.ttf",
+      "family": "Amiri",
+      "script": "Arabic",
+      "bytes": 431116
+    },
+    {
+      "file": "Amiri-Bold.ttf",
+      "family": "Amiri",
+      "script": "Arabic",
+      "bytes": 413480
+    },
+    {
+      "file": "Amiri-Italic.ttf",
+      "family": "Amiri",
+      "script": "Arabic",
+      "bytes": 428532
+    },
+    {
+      "file": "NotoSansDevanagari-Regular.woff2",
+      "family": "Noto Sans Devanagari",
+      "script": "Hindi",
+      "bytes": 120056
+    },
+    {
+      "file": "NotoSansDevanagari-Bold.woff2",
+      "family": "Noto Sans Devanagari",
+      "script": "Hindi",
+      "bytes": 120056
+    }
+  ]
+}
