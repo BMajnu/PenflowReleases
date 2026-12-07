@@ -3,7 +3,7 @@
 ## v3.1.0 (Latest Production Release)
 
 **Windows Installer:** [`Penflow-AI-Word-Setup-3.1.0.exe`](https://github.com/BMajnu/PenflowReleases/releases/download/v3.1.0/Penflow-AI-Word-Setup-3.1.0.exe) (`31.1 MB` · SHA-256: `342af5f9cfbcf040747837edebef01da443fd8bbe0dc0cbd22a46e07a623981b`)  
-**Live Web Studio:** [https://bmajnu.github.io/PenflowReleases/app/](https://bmajnu.github.io/PenflowReleases/app/)
+**Live Web Studio:** [https://penflowai.top/app/](https://penflowai.top/app/)
 
 ### What's New
 - **Redesigned 15-Step Interactive Bilingual Tutorial (English & বাংলা):** Deep spotlight walkthrough covering all 4 workspaces, Project Base Memory (Model Guidance), Surgical Line-by-Line Editing, 54MP Instant Preview, Hover-to-Cancel AI Images, and Auto-Updates.

@@ -7,7 +7,7 @@
 - **Automatic Updates:** Penflow checks for signed/SHA-256 verified updates automatically and upgrades cleanly in 1 click.
 
 ## 2. Live Web Studio (Zero Install)
-- Open **[https://bmajnu.github.io/PenflowReleases/app/](https://bmajnu.github.io/PenflowReleases/app/)** in any modern browser (Chrome, Edge, Brave, Firefox, or Safari with WebGPU/WebGL2).
+- Open **[https://penflowai.top/app/](https://penflowai.top/app/)** in any modern browser (Chrome, Edge, Brave, Firefox, or Safari with WebGPU/WebGL2).
 - Sign in with Google or open **Settings → API Keys & Quota** to add your Gemini, OpenAI, Claude, DeepSeek, Groq, Mistral, OpenRouter, or Together AI key.
 - Use the top-right **Fullscreen** button for distraction-free editing (`Esc` to exit).
 - Export documents directly to standard **Microsoft Word (`.docx`)** or print-ready **PDF (`.pdf`)**.

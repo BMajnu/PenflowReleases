@@ -5,8 +5,8 @@
   <p><em>Flawless Bangla (SolaimanLipi, Kalpurush, Nikosh) · English · Arabic RTL · Higher Math · 54MP Handwritten OCR · 56 Master Templates</em></p>
   <p>
     <a href="https://github.com/BMajnu/PenflowReleases/releases/download/v3.1.0/Penflow-AI-Word-Setup-3.1.0.exe"><strong>Download for Windows (31.1 MB)</strong></a> &nbsp;·&nbsp;
-    <a href="https://bmajnu.github.io/PenflowReleases/"><strong>Official Website</strong></a> &nbsp;·&nbsp;
-    <a href="https://bmajnu.github.io/PenflowReleases/app/"><strong>Launch Live Web Studio</strong></a> &nbsp;·&nbsp;
+    <a href="https://penflowai.top/"><strong>Official Website</strong></a> &nbsp;·&nbsp;
+    <a href="https://penflowai.top/app/"><strong>Launch Live Web Studio</strong></a> &nbsp;·&nbsp;
     <a href="https://github.com/BMajnu/PenflowReleases/releases"><strong>All Releases</strong></a>
   </p>
   <p>
@@ -46,10 +46,10 @@
 
 ## Live Web Studio (Try Right in Your Browser)
 
-Run Penflow AI Word online with zero installation at **[https://bmajnu.github.io/PenflowReleases/app/](https://bmajnu.github.io/PenflowReleases/app/)**:
+Run Penflow AI Word online with zero installation at **[https://penflowai.top/app/](https://penflowai.top/app/)**:
 - Built-in **SolaimanLipi** + **14-font multilingual Web Font Pack** (`Kalpurush`, `Nikosh`, `Siyam Rupali`, `Amiri`, `Caladea`, `Carlito`, `Noto Sans Devanagari`)
 - **Web Font Installer & Manager** (upload any `.ttf` / `.otf` / `.ttc` / `.woff` / `.woff2` persistently in browser IndexedDB, drag-and-drop onto canvas, or 1-click PC font import)
-- **56 Ready Master Templates** loadable directly via `?preview=1&template=<id>` (e.g. [Higher Math Exam Paper](https://bmajnu.github.io/PenflowReleases/app/?preview=1&template=question-paper), [OMR Sheet](https://bmajnu.github.io/PenflowReleases/app/?preview=1&template=omr-sheet), [Research Paper](https://bmajnu.github.io/PenflowReleases/app/?preview=1&template=research-paper))
+- **56 Ready Master Templates** loadable directly via `?preview=1&template=<id>` (e.g. [Higher Math Exam Paper](https://penflowai.top/app/?preview=1&template=question-paper), [OMR Sheet](https://penflowai.top/app/?preview=1&template=omr-sheet), [Research Paper](https://penflowai.top/app/?preview=1&template=research-paper))
 - Native Browser Fullscreen mode, Word-compatible `.docx` & print-ready `.pdf` export, and BYOK multi-provider AI generation.
 
 ---
@@ -100,6 +100,6 @@ Run Penflow AI Word online with zero installation at **[https://bmajnu.github.io
 ## Support & Official Contact
 
 - **Publisher:** TechZone IT (Developer: Badiuzzaman Majnu)
-- **Website:** [https://bmajnu.github.io/PenflowReleases/](https://bmajnu.github.io/PenflowReleases/) · [https://techzoneit.top](https://techzoneit.top)
+- **Website:** [https://penflowai.top/](https://penflowai.top/) · [https://techzoneit.top](https://techzoneit.top)
 - **Address:** Station Road, Aditmari, Lalmonirhat, Bangladesh
 - **Phone / Support (Bangladesh):** `+880 1796-072129` · `+880 1717-444557`
