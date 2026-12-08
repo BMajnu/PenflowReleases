@@ -67,16 +67,21 @@
       padding: 0;
       width: 100%;
       height: 100%;
+      height: 100dvh;
       overflow: hidden;
+      overscroll-behavior: none;
+      -webkit-tap-highlight-color: transparent;
       background: var(--bg);
       color: var(--text);
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     }
     #penflow_canvas {
-      position: absolute;
+      position: fixed;
       inset: 0;
       width: 100%;
       height: 100%;
+      height: 100dvh;
+      padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
       display: block;
       outline: none;
       touch-action: none;
@@ -163,7 +168,7 @@
   </div>
 
   <script type="module">
-    import init from './penflow_studio.js?v=3.1.2-mobile-oauth';
+    import init from './penflow_studio.js?v=3.1.3-pro-oauth-mobile';
 
     // Prevent browser Save/Print/Open/Find dialogs so Penflow's native editor shortcuts work cleanly.
     window.addEventListener('keydown', (e) => {
@@ -175,10 +180,20 @@
       }
     }, { capture: true });
 
-    // Notify canvas immediately when entering/exiting Browser Fullscreen so layout & toolbar icon update right away.
+    // Notify canvas immediately when entering/exiting Browser Fullscreen or when mobile virtual keyboard resizes visualViewport.
     const onFsChange = () => window.dispatchEvent(new Event('resize'));
     document.addEventListener('fullscreenchange', onFsChange);
     document.addEventListener('webkitfullscreenchange', onFsChange);
+    if (window.visualViewport) {
+      const syncViewport = () => {
+        const c = document.getElementById('penflow_canvas');
+        if (c && window.visualViewport) {
+          c.style.height = Math.round(window.visualViewport.height) + 'px';
+        }
+        window.dispatchEvent(new Event('resize'));
+      };
+      window.visualViewport.addEventListener('resize', syncViewport);
+    }
 
     const bar = document.getElementById('pfLoadBar');
     const statusEl = document.getElementById('pfLoadStatus');
@@ -195,7 +210,7 @@
 
     async function boot() {
       try {
-        const wasmUrl = new URL('./penflow_studio_bg.wasm?v=3.1.2-mobile-oauth', import.meta.url);
+        const wasmUrl = new URL('./penflow_studio_bg.wasm?v=3.1.3-pro-oauth-mobile', import.meta.url);
         const response = await fetch(wasmUrl);
         if (!response.ok) {
           throw new Error(`Unable to load studio package (${response.status} ${response.statusText}).`);
