@@ -254,7 +254,8 @@
     <a href="#pricing" data-i18n="navPricing">Pricing</a>
     <a href="#faq" data-i18n="navFaq">FAQ</a>
     <a href="app/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="margin-top:4px;" data-i18n="heroLiveAppCta">Launch Live Web App ↗</a>
-    <button type="button" class="btn btn-primary" data-open-modal="download" style="margin-top:4px;" data-i18n="heroPrimaryCta">Download for Windows (31.1 MB)</button>
+    <a href="#download" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-download-target="android" style="margin-top:4px;" data-i18n="heroMobileCta">Download for Mobile (Android APK)</a>
+    <button type="button" class="btn btn-primary" data-open-modal="download" style="margin-top:4px;" data-i18n="heroPrimaryCta">Download for PC (Windows · 30.9 MB)</button>
   </div>
 
   <main id="top">
@@ -282,8 +283,12 @@
         <div class="hero-cta-row reveal">
           <button type="button" class="btn btn-primary btn-lg" data-open-modal="download">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            <span data-i18n="heroPrimaryCta">Download for Windows (31.1 MB)</span>
+            <span data-i18n="heroPrimaryCta">Download for PC (Windows · 30.9 MB)</span>
           </button>
+          <a href="#download" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg" data-download-target="android">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            <span data-i18n="heroMobileCta">Download for Mobile (Android APK)</span>
+          </a>
           <a href="app/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
             <span data-i18n="heroLiveAppCta">Launch Live Web App ↗</span>
@@ -295,11 +300,11 @@
         </div>
 
         <div class="hero-meta-strip reveal">
-          <span><strong data-i18n="metaSize">31.1 MB Lightweight Footprint</strong> · <span data-i18n="metaSpeed">Instant Launch on Any Laptop</span></span>
+          <span><strong data-i18n="metaSize">30.9 MB Lightweight Footprint</strong> · <span data-i18n="metaSpeed">Instant Launch on Any Laptop</span></span>
           <span>•</span>
           <span data-i18n="metaBridge">3-Tier Bridge (Flow / Front / Depth) · Your Own AI Keys · 100% Offline AI</span>
           <span>•</span>
-          <span>Windows 10 / 11 (64-bit)</span>
+          <span>Windows 10 / 11 (64-bit) · Android 9+ · Web</span>
         </div>
 
         <div class="hero-motion-control reveal">
@@ -744,7 +749,8 @@
           <h2 class="section-title" style="max-width:740px;margin-inline:auto;" data-i18n-html="ctaTitle">Upgrade Your Document Workflow to <span class="text-gradient">31.1 MB Effortless Speed</span></h2>
           <p class="section-subtitle" style="margin-bottom:28px;" data-i18n="ctaSubtitle">Install in seconds, explore the live studio right now, or launch your next exam paper, book, or report with zero office bloat.</p>
           <div class="hero-cta-row" style="margin-bottom:0;">
-            <button type="button" class="btn btn-primary btn-lg" data-open-modal="download" data-i18n="heroPrimaryCta">Download for Windows (31.1 MB)</button>
+            <button type="button" class="btn btn-primary btn-lg" data-open-modal="download" data-i18n="heroPrimaryCta">Download for PC (Windows · 30.9 MB)</button>
+            <a href="#download" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg" data-download-target="android" data-i18n="heroMobileCta">Download for Mobile (Android APK)</a>
             <a href="#live-preview" class="btn btn-secondary btn-lg" data-i18n="heroSecondaryCta">Try Real Penflow UI Live</a>
           </div>
         </div>
@@ -780,7 +786,8 @@
           <h4 data-i18n="footRes">Resources</h4>
           <ul class="footer-links">
             <li><a href="app/" target="_blank" rel="noopener noreferrer" data-i18n="heroLiveAppCta">Launch Live Web App ↗</a></li>
-            <li><a href="https://github.com/BMajnu/PenflowReleases/releases" target="_blank" rel="noopener noreferrer" data-i18n="footReleases">Windows Releases</a></li>
+            <li><a href="#download" target="_blank" rel="noopener noreferrer" data-download-target="windows" data-i18n="footReleases">PC Windows Installer</a></li>
+            <li><a href="#download" target="_blank" rel="noopener noreferrer" data-download-target="android" data-i18n="footAndroidApk">Android Mobile APK</a></li>
             <li><a href="https://techzoneit.top" target="_blank" rel="noopener noreferrer">techzoneit.top</a></li>
             <li><a href="privacy.html" data-i18n="footPrivacy">Privacy Policy</a></li>
             <li><a href="#faq" data-i18n="navFaq">FAQ</a></li>
@@ -814,9 +821,13 @@
         <p id="modalSubtitle" style="margin:0;color:var(--text-secondary);font-size:0.9rem;"></p>
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px;">
-        <a class="btn btn-primary" href="https://github.com/BMajnu/PenflowReleases/releases" target="_blank" rel="noopener noreferrer">
+        <a class="btn btn-primary" href="#download" target="_blank" rel="noopener noreferrer" data-download-target="windows">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          <span data-i18n="modalDlBtn">Download Penflow-AI-Word-Setup-3.1.0.exe</span>
+          <span data-i18n="modalDlBtn">Download for PC (Windows · 30.9 MB)</span>
+        </a>
+        <a class="btn btn-primary" style="background:linear-gradient(135deg,#10b981,#059669);" href="#download" target="_blank" rel="noopener noreferrer" data-download-target="android">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+          <span data-i18n="modalDlAndroidBtn">Download for Mobile (Android APK)</span>
         </a>
         <a class="btn btn-secondary" href="app/" target="_blank" rel="noopener noreferrer" data-i18n="heroLiveAppCta">Launch Live Web App ↗</a>
       </div>
@@ -856,9 +867,9 @@
     </div>
   </div>
 
-  <script src="js/data.js?v=3.1.2"></script>
-  <script src="js/samples-data.js?v=3.1.2"></script>
-  <script src="js/app.js?v=3.1.2"></script>
+  <script src="js/data.js?v=3.1.7"></script>
+  <script src="js/samples-data.js?v=3.1.7"></script>
+  <script src="js/app.js?v=3.1.7"></script>
   <noscript>
     <div style="max-width:860px;margin:24px auto;padding:20px;color:#e2e8f0;background:#0f172a;border-radius:12px;font-family:system-ui,sans-serif;">
       <h2>Penflow AI Word v3.1.0 — Bangla, English &amp; Arabic AI Word Processor (TechZone IT)</h2>

@@ -113,7 +113,8 @@
       heroPill: "All-in-One AI Word Studio for Windows & Web · Opens in Under 1 Second",
       heroTitle: "The <span class=\"text-gradient\">31.1 MB AI Word Studio</span> Built for Bangla, Arabic &amp; Precision Publishing",
       heroSubtitle: "Turn handwritten exam sheets, phone photos, voice dictation, or simple instructions into print-ready Microsoft Word & PDF documents — with zero 4 GB office bloat.",
-      heroPrimaryCta: "Download for Windows (31.1 MB)",
+      heroPrimaryCta: "Download for PC (Windows · 30.9 MB)",
+      heroMobileCta: "Download for Mobile (Android APK)",
       heroSecondaryCta: "Try Real Penflow UI Live",
       heroLiveAppCta: "Launch Live Web App ↗",
       heroSamplesCta: "Explore 56 Real Samples ↓",
@@ -227,13 +228,15 @@
       footerDesc: "Ultra-light 31.1 MB AI word processor and document studio built by TechZone IT for effortless Bangla, English, and Arabic publishing.",
       footProd: "Product",
       footRes: "Resources",
-      footReleases: "Windows Releases",
+      footReleases: "PC Windows Installer",
+      footAndroidApk: "Android Mobile APK",
       footPrivacy: "Privacy Policy",
       footContact: "TechZone IT Contact",
       footAddress: "Station Road, Aditmari, Lalmonirhat, Bangladesh",
-      footRight: "31.1 MB Ultra-Light Studio · Built in Bangladesh",
+      footRight: "30.9 MB Ultra-Light Studio · Built in Bangladesh",
       modalTitle: "Download & Activate Penflow AI Word",
-      modalDlBtn: "Download Penflow-AI-Word-Setup-3.1.0.exe",
+      modalDlBtn: "Download for PC (Windows · 30.9 MB)",
+      modalDlAndroidBtn: "Download for Mobile (Android APK)",
       modalPayNote: "After sending your plan amount, submit the Transaction ID inside Penflow AI Word → Profile → Subscription & Upgrade, or contact TechZone IT at 01796072129 / 01717444557."
     },
     bn: {
@@ -249,7 +252,8 @@
       heroPill: "উইন্ডোজ ও ওয়েবের অল-ইন-ওয়ান AI ওয়ার্ড স্টুডিও · ১ সেকেন্ডের কমে চালু",
       heroTitle: "মাত্র <span class=\"text-gradient\">৩১.১ MB হালকা AI ওয়ার্ড স্টুডিও</span> — বাংলা, আরবি ও নিখুঁত প্রকাশনায়",
       heroSubtitle: "হাতের লেখা প্রশ্নপত্র, ফোনের ছবি, ভয়েস টাইপিং বা সাধারণ নির্দেশ থেকে প্রিন্ট-রেডি MS Word ও PDF তৈরি করুন — কোনো ৪ GB ভারী অফিস ঝামেলা ছাড়াই।",
-      heroPrimaryCta: "উইন্ডোজের জন্য ডাউনলোড (৩১.১ MB)",
+      heroPrimaryCta: "পিসির জন্য ডাউনলোড (Windows · ৩০.৯ MB)",
+      heroMobileCta: "মোবাইলের জন্য ডাউনলোড (Android APK)",
       heroSecondaryCta: "আসল Penflow UI লাইভ দেখুন",
       heroLiveAppCta: "লাইভ ওয়েব অ্যাপ চালু করুন ↗",
       heroSamplesCta: "৫৬টি আসল স্যাম্পল দেখুন ↓",
@@ -363,13 +367,15 @@
       footerDesc: "বাংলা, ইংরেজি ও আরবি প্রকাশনার জন্য টেকজোন আইটি নির্মিত মাত্র ৩১.১ MB হালকা AI ওয়ার্ড প্রসেসর ও ডকুমেন্ট স্টুডিও।",
       footProd: "প্রোডাক্ট",
       footRes: "রিসোর্স",
-      footReleases: "উইন্ডোজ রিলিজ",
+      footReleases: "পিসি উইন্ডোজ ইনস্টলার",
+      footAndroidApk: "অ্যান্ড্রয়েড মোবাইল APK",
       footPrivacy: "গোপনীয়তা নীতি",
       footContact: "টেকজোন আইটি যোগাযোগ",
       footAddress: "স্টেশন রোড, আদিতমারী, লালমনিরহাট, বাংলাদেশ",
-      footRight: "৩১.১ MB হালকা স্টুডিও · বাংলাদেশে তৈরি",
+      footRight: "৩০.৯ MB হালকা স্টুডিও · বাংলাদেশে তৈরি",
       modalTitle: "Penflow AI Word ডাউনলোড ও অ্যাক্টিভেশন",
-      modalDlBtn: "ডাউনলোড Penflow-AI-Word-Setup-3.1.0.exe",
+      modalDlBtn: "পিসি ডাউনলোড (Windows · ৩০.৯ MB)",
+      modalDlAndroidBtn: "মোবাইল ডাউনলোড (Android APK)",
       modalPayNote: "প্ল্যানের টাকা পাঠানোর পর Penflow AI Word → Profile → Subscription & Upgrade-এ ট্রানজেকশন আইডি দিন অথবা টেকজোন আইটিতে কল করুন: 01796072129 / 01717444557।"
     }
   };
@@ -826,8 +832,8 @@
     if (badge) badge.textContent = `${pick(plan.nameEn, plan.nameBn)} · ${price}`;
     if (sub) {
       sub.textContent = pick(
-        "Download the official 31.1 MB ultra-light v3.1.0 Windows app below. To activate Penflow Cloud daily token quotas, send your plan fee to any verified TechZone IT account:",
-        "নিচ থেকে অফিসিয়াল ৩১.১ MB হালকা v3.1.0 উইন্ডোজ অ্যাপ ডাউনলোড করুন। Penflow Cloud দৈনিক টোকেন সাবস্ক্রিপশন অ্যাক্টিভেট করতে টেকজোন আইটির যেকোনো ভেরিফায়েড অ্যাকাউন্টে ফি পাঠান:"
+        "Download the official Penflow AI Word v3.1.0 app for Windows PC (30.9 MB) or Android Mobile (APK) below. To activate Penflow Cloud daily token quotas, send your plan fee to any verified TechZone IT account:",
+        "নিচ থেকে অফিসিয়াল Penflow AI Word v3.1.0 অ্যাপ — পিসি (Windows · ৩০.৯ MB) অথবা মোবাইল (Android APK) ডাউনলোড করুন। Penflow Cloud দৈনিক টোকেন সাবস্ক্রিপশন অ্যাক্টিভেট করতে টেকজোন আইটির ভেরিফায়েড অ্যাকাউন্টে ফি পাঠান:"
       );
     }
     if (payGrid) {
@@ -1316,6 +1322,14 @@
         document.querySelectorAll(".billing-opt").forEach(b => b.classList.toggle("active", b === btn));
         renderPricing();
       });
+    });
+
+    const dlBase = `${DATA.meta.repoUrl}/releases/download/v${DATA.meta.version}/`;
+    const winUrl = dlBase + (DATA.meta.installerFile || "Penflow-AI-Word-Setup-3.1.0.exe");
+    const apkUrl = dlBase + (DATA.meta.androidApkFile || "Penflow-AI-Word-v3.1.0-android-release.apk");
+    document.querySelectorAll("[data-download-target]").forEach(el => {
+      const target = el.getAttribute("data-download-target");
+      el.setAttribute("href", target === "android" ? apkUrl : winUrl);
     });
 
     document.querySelectorAll("[data-open-modal]").forEach(btn => {

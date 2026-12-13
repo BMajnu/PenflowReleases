@@ -619,8 +619,8 @@
 
     async function boot() {
       try {
-        const { default: init } = await import('./penflow_studio.js?v=3.1.6-camera-3slot-pro');
-        const wasmUrl = new URL('./penflow_studio_bg.wasm?v=3.1.6-camera-3slot-pro', import.meta.url);
+        const { default: init } = await import('./penflow_studio.js?v=3.1.7-v31017');
+        const wasmUrl = new URL('./penflow_studio_bg.wasm?v=3.1.7-v31017', import.meta.url);
         const response = await fetch(wasmUrl);
         if (!response.ok) {
           throw new Error(`Unable to load studio package (${response.status} ${response.statusText}).`);
@@ -681,6 +681,6 @@
 
     boot();
   </script>
-  <noscript><p style="padding:24px;color:#f1f5f9;">Penflow AI Word Live Web Studio requires JavaScript and WebGPU/WebGL2. <a style="color:#22d3ee;" href="../">Visit the Penflow AI Word homepage</a> or download the 31.1 MB Windows Desktop App.</p></noscript>
+  <noscript><p style="padding:24px;color:#f1f5f9;">Penflow AI Word Live Web Studio requires JavaScript and WebGPU/WebGL2. <a style="color:#22d3ee;" href="../">Visit the Penflow AI Word homepage</a> to download the 30.9 MB Windows PC App or Android Mobile APK.</p></noscript>
 </body>
 </html>
