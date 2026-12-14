@@ -1,6 +1,10 @@
-# Static hosting headers for Penflow AI Word website & standalone /app/ web studio
+# Static hosting & Cloudflare Pages security + caching headers for Penflow AI Word
 /*
   X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(self), microphone=(self), geolocation=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
 
 /*.wasm
   Content-Type: application/wasm
@@ -16,7 +20,19 @@
 /app/*.js
   Cache-Control: public, max-age=31536000, immutable
 
+/assets/*.webp
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/*.png
+  Cache-Control: public, max-age=2592000
+
+/app/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
 /index.html
+  Cache-Control: no-cache
+
+/bn/index.html
   Cache-Control: no-cache
 
 /app/index.html

@@ -21,8 +21,8 @@
     })();
   </script>
   <!-- PENFLOW_APP_SEO_START -->
-  <title>Penflow AI Word v3.1.0 — Live Web Studio (Bangla, Arabic &amp; Math AI Word Editor)</title>
-  <meta name="description" content="Launch Penflow AI Word v3.1.0 Live Web Studio directly in your browser. Write, scan, format 2-column Bangla (SolaimanLipi, Kalpurush, Nikosh), Arabic (Amiri), and math documents, install custom fonts, and export to .docx or PDF.">
+  <title>Penflow AI Word v3.1.18 — Live Web Studio (Bangla, Arabic &amp; Math AI Word Editor)</title>
+  <meta name="description" content="Launch Penflow AI Word v3.1.18 Live Web Studio directly in your browser. Write, scan, format 2-column Bangla (SolaimanLipi, Kalpurush, Nikosh), Arabic (Amiri), and math documents, install custom fonts, and export to .docx or PDF.">
   <meta name="keywords" content="Penflow AI Word Web App, Online Bangla Word Processor, SolaimanLipi Online Editor, AI Document Studio Browser, Free Online DOCX PDF Editor, WebAssembly Word Processor">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#070b14">
@@ -30,11 +30,11 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Penflow AI Word">
   <meta property="og:url" content="https://penflowai.top/app/">
-  <meta property="og:title" content="Penflow AI Word v3.1.0 — Live Web Studio">
+  <meta property="og:title" content="Penflow AI Word v3.1.18 — Live Web Studio">
   <meta property="og:description" content="Full AI Word Processor &amp; Document Studio in your browser with SolaimanLipi, Kalpurush, Amiri, 56 master templates, custom web font installer, and .docx/.pdf export.">
   <meta property="og:image" content="https://penflowai.top/assets/hero.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Penflow AI Word v3.1.0 — Live Web Studio">
+  <meta name="twitter:title" content="Penflow AI Word v3.1.18 — Live Web Studio">
   <meta name="twitter:description" content="Edit Bangla, English, Arabic &amp; math documents live in your browser with 56 master templates and custom web font installation.">
   <meta name="twitter:image" content="https://penflowai.top/assets/hero.png">
   <link rel="icon" type="image/x-icon" href="./penflow.ico">
@@ -48,7 +48,7 @@
   "url": "https://penflowai.top/app/",
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Any (WebGPU / WebGL2 Browser)",
-  "softwareVersion": "3.1.0",
+  "softwareVersion": "3.1.18",
   "inLanguage": [
     "en",
     "bn",
@@ -259,12 +259,12 @@
   <div id="penflow_loading" role="status" aria-live="polite">
     <div class="loader-brand">
       <img src="./penflow-256.png" alt="Penflow AI Word">
-      <span>Penflow AI Word v3.1.0 &middot; Web Studio</span>
+      <span>Penflow AI Word v3.1.18 &middot; Web Studio</span>
     </div>
     <div class="loader-bar-wrap">
       <div class="loader-bar" id="pfLoadBar"></div>
     </div>
-    <div class="loader-status" id="pfLoadStatus">Starting Penflow AI Word Studio v3.1.0&hellip;</div>
+    <div class="loader-status" id="pfLoadStatus">Starting Penflow AI Word Studio v3.1.18&hellip;</div>
     <div class="loader-note">Sign in with Google or use your API key to generate, edit, and export Bangla, English, Arabic &amp; math documents directly in your browser.</div>
     <div class="loader-error" id="pfLoadError"></div>
   </div>
@@ -619,8 +619,8 @@
 
     async function boot() {
       try {
-        const { default: init } = await import('./penflow_studio.js?v=3.1.7-v31017');
-        const wasmUrl = new URL('./penflow_studio_bg.wasm?v=3.1.7-v31017', import.meta.url);
+        const { default: init } = await import('./penflow_studio.js?v=3.1.18');
+        const wasmUrl = new URL('./penflow_studio_bg.wasm?v=3.1.18', import.meta.url);
         const response = await fetch(wasmUrl);
         if (!response.ok) {
           throw new Error(`Unable to load studio package (${response.status} ${response.statusText}).`);
@@ -681,6 +681,6 @@
 
     boot();
   </script>
-  <noscript><p style="padding:24px;color:#f1f5f9;">Penflow AI Word Live Web Studio requires JavaScript and WebGPU/WebGL2. <a style="color:#22d3ee;" href="../">Visit the Penflow AI Word homepage</a> to download the 30.9 MB Windows PC App or Android Mobile APK.</p></noscript>
+  <noscript><p style="padding:24px;color:#f1f5f9;">Penflow AI Word Live Web Studio requires JavaScript and WebGPU/WebGL2. <a style="color:#22d3ee;" href="../">Visit the Penflow AI Word homepage</a> to download the 31 MB Windows PC App or Android Mobile APK.</p></noscript>
 </body>
 </html>

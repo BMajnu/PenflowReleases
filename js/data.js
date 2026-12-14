@@ -1,18 +1,21 @@
-// Penflow AI Word v3.1.0 — Bilingual Website Data (English & Bangla)
+// Penflow AI Word v3.1.18 — Bilingual Website Data (English & Bangla)
 // TechZone IT · https://techzoneit.top
 
 window.PENFLOW_DATA = {
   meta: {
     name: "Penflow AI Word",
-    version: "3.1.0",
-    installerFile: "Penflow-AI-Word-Setup-3.1.0.exe",
-    installerSizeMB: "30.9 MB",
-    androidApkFile: "Penflow-AI-Word-v3.1.0-android-release.apk",
-    androidApkSizeMB: "182.6 MB",
+    version: "3.1.18",
+    installerFile: "Penflow-AI-Word-Setup-3.1.18.exe",
+    installerSizeMB: "31 MB",
+    androidApkFile: "Penflow-AI-Word-v3.1.18-android-release.apk",
+    androidApkSizeMB: "41.3 MB",
     repoUrl: "https://github.com/BMajnu/PenflowReleases",
     releasesUrl: "https://github.com/BMajnu/PenflowReleases/releases",
     websiteUrl: "https://techzoneit.top",
     liveAppUrl: "app/",
+    msStoreUrl: "https://apps.microsoft.com/detail/9nqp9fj5zwnt",
+    facebookUrl: "https://www.facebook.com/profile.php?id=61597537850907",
+    whatsappUrl: "https://wa.me/8801796072129",
     orgNameEn: "TechZone IT",
     orgNameBn: "টেকজোন আইটি",
     developer: "Badiuzzaman Majnu",
@@ -34,7 +37,7 @@ window.PENFLOW_DATA = {
     { name: "Zotero Citations", color: "#ef4444" },
     { name: "Flawless Bangla & Arabic", color: "#38bdf8" },
     { name: "Instant Folder Preview", color: "#22d3ee" },
-    { name: "31.1 MB Ultra-Light Studio", color: "#818cf8" }
+    { name: "31 MB Ultra-Light Studio", color: "#818cf8" }
   ],
 
   pillars: [
@@ -48,7 +51,7 @@ window.PENFLOW_DATA = {
   screenshots: [
     {
       id: "hero",
-      src: "assets/hero.png",
+      src: "assets/hero.webp",
       tabEn: "Crystal Light Editor",
       tabBn: "লাইট এডিটর",
       titleEn: "Crystal Light Editor — Higher Math Exam Paper & AI Dock",
@@ -58,7 +61,7 @@ window.PENFLOW_DATA = {
     },
     {
       id: "studio_agent",
-      src: "assets/studio_agent.png",
+      src: "assets/studio_agent.webp",
       tabEn: "AI Agent Studio",
       tabBn: "AI এজেন্ট স্টুডিও",
       titleEn: "Dedicated AI Agent Workspace With 56 Master Templates",
@@ -68,7 +71,7 @@ window.PENFLOW_DATA = {
     },
     {
       id: "dark",
-      src: "assets/dark.png",
+      src: "assets/dark.webp",
       tabEn: "Obsidian Dark",
       tabBn: "অবসিডিয়ান ডার্ক",
       titleEn: "Obsidian Dark Studio for Long Writing & Exam Composing",
@@ -78,7 +81,7 @@ window.PENFLOW_DATA = {
     },
     {
       id: "design",
-      src: "assets/design.png",
+      src: "assets/design.webp",
       tabEn: "Design & Borders",
       tabBn: "ডিজাইন ও বর্ডার",
       titleEn: "Document Themes, Page Borders & Watermarks",
@@ -88,7 +91,7 @@ window.PENFLOW_DATA = {
     },
     {
       id: "layout",
-      src: "assets/layout.png",
+      src: "assets/layout.webp",
       tabEn: "Exam Layout",
       tabBn: "প্রশ্নপত্র লেআউট",
       titleEn: "Precision Margins, Multi-Column & MCQ Formatting",
@@ -98,7 +101,7 @@ window.PENFLOW_DATA = {
     },
     {
       id: "references",
-      src: "assets/references.png",
+      src: "assets/references.webp",
       tabEn: "References",
       tabBn: "রেফারেন্স ও জোটেরো",
       titleEn: "Automatic Table of Contents, Footnotes & Zotero",
@@ -108,7 +111,7 @@ window.PENFLOW_DATA = {
     },
     {
       id: "review",
-      src: "assets/review.png",
+      src: "assets/review.webp",
       tabEn: "Review & Proofing",
       tabBn: "রিভিউ ও বানান যাচাই",
       titleEn: "Track Changes, Margin Comments & Offline Spell Check",
@@ -118,7 +121,7 @@ window.PENFLOW_DATA = {
     },
     {
       id: "backstage",
-      src: "assets/backstage.png",
+      src: "assets/backstage.webp",
       tabEn: "Export & Vault",
       tabBn: "এক্সপোর্ট ও সেভ",
       titleEn: "Microsoft Word, Print-Ready PDF & Smart .pfd Files",
@@ -133,8 +136,8 @@ window.PENFLOW_DATA = {
       id: "penflow",
       nameEn: "Penflow AI Word",
       nameBn: "Penflow AI Word",
-      sizeLabelEn: "31.1 MB",
-      sizeLabelBn: "৩১.১ MB",
+      sizeLabelEn: "31 MB",
+      sizeLabelBn: "৩১ MB",
       widthPct: 6,
       highlight: true,
       noteEn: "Opens in under 1 second · Smooth even on 4 GB RAM laptops · Full Word editor + AI Studio + 34 human voices included",
@@ -361,7 +364,7 @@ window.PENFLOW_DATA = {
     { p: 4, te: "100% Offline Local AI via Ollama", tb: "১০০% অফলাইন লোকাল AI (Ollama)", de: "Run private local AI models right on your own computer with zero internet — ideal for confidential exam papers and office files.", db: "ইন্টারনেট ছাড়াই সরাসরি নিজের পিসিতে প্রাইভেট AI চালান — গোপনীয় প্রশ্নপত্র ও অফিসের কাজের জন্য ১০০% নিরাপদ।" },
     { p: 4, te: "Instant Preview Right Inside Windows Folders", tb: "অ্যাপ না খুলেই ফোল্ডার থেকে লাইভ পেজ প্রিভিউ", de: "Click any .pfd document in Windows File Explorer to read crisp rendered pages instantly in the preview pane — even huge 90+ MB files!", db: "অ্যাপ না খুলেই Windows Explorer-এ যেকোনো .pfd ফাইলে (৯০+ MB বড় ফাইলও!) ক্লিক করে ডান পাশের প্রিভিউ প্যানে লাইভ পেজ পড়ুন।" },
     { p: 4, te: "Encrypted .pfd Smart Files & Right-Click -> New", tb: "সুরক্ষিত এনক্রিপ্টেড .pfd ফাইল ও রাইট-ক্লিক নিউ", de: "Stores your Word pages, edits, scans, and AI chat inside one secure encrypted .pfd file — plus right-click anywhere in Windows -> New -> Penflow AI Word Document.", db: "ডকুমেন্ট, ছবি ও AI চ্যাট এক ফাইলে এনক্রিপ্টেড থাকে, আর ডেস্কটপ/ফোল্ডারে রাইট-ক্লিক করেই নতুন .pfd বানানো যায়।" },
-    { p: 4, te: "Ultra-Light 31.1 MB Footprint & Hybrid Auto-Updater", tb: "মাত্র ৩১.১ MB হালকা অ্যাপ ও অটো-আপডেটার", de: "No heavy 4 GB Office install — installs in seconds with 34 natural human tutorial voices and SHA-256 verified silent auto-updates.", db: "৪ GB ভারী অফিসের মতো RAM খায় না — ৩৪টি মানবিক টিউটোরিয়াল ভয়েস ও SHA-256 যাচাইকৃত অটো-আপডেটারসহ চোখের পলকে চালু হয়।" },
+    { p: 4, te: "Ultra-Light 31 MB Footprint & Hybrid Auto-Updater", tb: "মাত্র ৩১ MB হালকা অ্যাপ ও অটো-আপডেটার", de: "No heavy 4 GB Office install — installs in seconds with 34 natural human tutorial voices and SHA-256 verified silent auto-updates.", db: "৪ GB ভারী অফিসের মতো RAM খায় না — ৩৪টি মানবিক টিউটোরিয়াল ভয়েস ও SHA-256 যাচাইকৃত অটো-আপডেটারসহ চোখের পলকে চালু হয়।" },
     { p: 4, te: "Live Bangla / English + 25+ UI Languages & Themes", tb: "তাৎক্ষণিক বাংলা/ইংরেজিসহ ২৫+ ভাষা ও ডার্ক/লাইট থিম", de: "Switch between Bangla, English, and 25+ global languages plus Obsidian Dark and Crystal Light modes cleanly in 1 click.", db: "এক ক্লিকেই বাংলা বা ইংরেজি ইন্টারফেস এবং চোখের আরামদায়ক ডার্ক বা লাইট থিম বদলে নিন।" },
     { p: 4, te: "Local-First Privacy — Zero Subscription Lock-In", tb: "আপনার ফাইল আপনার পিসিতেই — কোনো জোরপূর্বক সাবস্ক্রিপশন নেই", de: "All files stay locally on your hard drive, exportable to standard .docx/.pdf anytime, with optional Penflow Cloud sync whenever you want it.", db: "সব ফাইল আপনার পিসিতেই থাকে, যেকোনো সময় .docx/.pdf নেওয়া যায় — বাধ্যতামূলক ক্লাউড বা মাসিক বিলের ঝামেলা নেই।" }
   ],
@@ -381,7 +384,7 @@ window.PENFLOW_DATA = {
     { fe: "Bangla Juktakkhor, Arabic RTL & Editable Math Equations", fb: "নিখুঁত বাংলা যুক্তাক্ষর, আরবি ও আসল গণিত সমীকরণ", pfs: "Full", pfe: "Flawless Bangla/Arabic + Word Math", pfb: "নিখুঁত বাংলা/আরবি + আসল গণিত সমীকরণ", ws: "Full", we: "Good (needs font setup)", wb: "ভালো (আলাদা ফন্ট সেটআপ লাগে)", ds: "Partial", de: "Limited math & print pagination", db: "গণিত ও প্রিন্ট পেজিনেশন দুর্বল", os: "Partial", oe: "Complex formula syntax", ob: "সমীকরণ লেখা বেশ জটিল" },
     { fe: "Windows Explorer Instant Live Document Preview", fb: "Windows Explorer-এ না খুলেই ডকুমেন্ট লাইভ প্রিভিউ", pfs: "Full", pfe: "Instant folder preview (up to 256 MB)", pfb: "তাৎক্ষণিক ফোল্ডার প্রিভিউ (২৫৬ MB পর্যন্ত)", ws: "Partial", we: "Often slow or hangs Explorer", wb: "অনেক সময় ধীর বা হ্যাং করে", ds: "None", de: "Browser only (no local file)", db: "পিসিতে লোকাল ফাইল প্রিভিউ নেই", os: "None", oe: "No Explorer preview pane", ob: "প্রিভিউ প্যান নেই" },
     { fe: "Ready-Made Exam, Office & Academic Templates", fb: "রেডিমেড প্রশ্নপত্র, অফিস ও একাডেমিক টেমপ্লেট", pfs: "Full", pfe: "56 Local + Bangla Exam Templates", pfb: "বাংলা প্রশ্নপত্রসহ ৫৬টি রেডি টেমপ্লেট", ws: "Partial", we: "Generic Western templates", wb: "বাংলা পরীক্ষার টেমপ্লেট নেই", ds: "Partial", de: "Basic web templates", db: "সীমিত সাধারণ টেমপ্লেট", os: "Partial", oe: "Few basic templates", ob: "খুব কম সাধারণ টেমপ্লেট" },
-    { fe: "App Size, Speed & Low-RAM Laptop Friendly", fb: "সফটওয়্যার সাইজ, স্পিড ও সাধারণ ল্যাপটপে চলা", pfs: "Full", pfe: "31.1 MB Ultra-Light • Instant Start", pfb: "৩১.১ MB হালকা • মুহূর্তেই চালু", ws: "Partial", we: "4+ GB Install • Heavy RAM", wb: "৪+ GB ভারী ইনস্টল • বেশি RAM", ds: "Partial", de: "Browser RAM heavy • Needs Net", db: "ব্রাউজার ভারী করে • নেট লাগে", os: "Partial", oe: "~1 GB install / ads in WPS", ob: "~১ GB ভারী / WPS-এ বিজ্ঞাপন" },
+    { fe: "App Size, Speed & Low-RAM Laptop Friendly", fb: "সফটওয়্যার সাইজ, স্পিড ও সাধারণ ল্যাপটপে চলা", pfs: "Full", pfe: "31 MB Ultra-Light • Instant Start", pfb: "৩১ MB হালকা • মুহূর্তেই চালু", ws: "Partial", we: "4+ GB Install • Heavy RAM", wb: "৪+ GB ভারী ইনস্টল • বেশি RAM", ds: "Partial", de: "Browser RAM heavy • Needs Net", db: "ব্রাউজার ভারী করে • নেট লাগে", os: "Partial", oe: "~1 GB install / ads in WPS", ob: "~১ GB ভারী / WPS-এ বিজ্ঞাপন" },
     { fe: "Mail Merge, Zotero Citations, Track Changes & Ink", fb: "মেইল মার্জ, Zotero সাইটেশন, ট্র্যাক চেঞ্জ ও পেন", pfs: "Full", pfe: "All included out of the box", pfb: "সবগুলো বিল্ট-ইন রয়েছে", ws: "Full", we: "Full (Zotero needs add-in)", wb: "আছে (Zotero আলাদা প্লাগইন লাগে)", ds: "Partial", de: "No built-in mail merge", db: "বিল্ট-ইন মেইল মার্জ নেই", os: "Partial", oe: "Partial / dated UI", ob: "আংশিক ও পুরোনো ডিজাইন" },
     { fe: "100% Live Bangla & English UI + Interactive Guide", fb: "সম্পূর্ণ লাইভ বাংলা/ইংরেজি ইন্টারফেস ও গাইড", pfs: "Full", pfe: "1-click Bangla/English + 15-Step Voice Tour", pfb: "১ ক্লিকে বাংলা/ইংরেজি + ১৫-ধাপের ভয়েস ট্যুর", ws: "Partial", we: "Separate language pack download", wb: "আলাদা ল্যাঙ্গুয়েজ প্যাক নামাতে হয়", ds: "Partial", de: "Must change Google account lang", db: "পুরো গুগল অ্যাকাউন্টের ভাষা বদলাতে হয়", os: "Partial", oe: "Incomplete Bangla UI", ob: "অসম্পূর্ণ বাংলা অনুবাদ" },
     { fe: "Monthly Cost & Freedom", fb: "খরচ ও ব্যবহারের স্বাধীনতা", pfs: "Full", pfe: "3-Tier Free Bridge / Own Keys / Offline", pfb: "৩-স্তরের ফ্রি ব্রিজ / নিজের Key / অফলাইন", ws: "None", we: "$30+/mo (Microsoft 365 + Copilot)", wb: "মাসে ~৳৩,৬০০+ (অনেক ব্যয়বহুল)", ds: "Partial", de: "$20+/mo for Gemini AI", db: "মাসে ~৳২,৪০০+ (Gemini AI)", os: "Partial", oe: "No AI (Libre) / Ads + Paid (WPS)", ob: "AI নেই / WPS-এ বিজ্ঞাপন ও পেইড" }
@@ -409,26 +412,26 @@ window.PENFLOW_DATA = {
     {
       qe: "Does Penflow AI Word require Microsoft Word or extra software to run?",
       qb: "Penflow AI Word চালাতে কি Microsoft Word বা আলাদা কোনো সফটওয়্যার লাগে?",
-      ae: "No. Penflow AI Word v3.1.0 is a completely self-contained desktop studio with a 31.1 MB ultra-light installer (including all 34 human bilingual tutorial voices). It installs in seconds and runs smoothly even on older 4 GB RAM Windows laptops — no heavy 4 GB Office suite needed.",
-      ab: "না। Penflow AI Word v3.1.0 সম্পূর্ণ স্বয়ংসম্পূর্ণ ও মাত্র ৩১.১ MB হালকা ডেস্কটপ অ্যাপ (৩৪টি মানবিক বাংলা ও ইংরেজি টিউটোরিয়াল ভয়েসসহ)। এটি কয়েক সেকেন্ডেই ইনস্টল হয় এবং সাধারণ ৪ GB RAM ল্যাপটপেও দ্রুত চলে — কোনো ভারী ৪ GB অফিস প্যাকেজের প্রয়োজন নেই।"
+      ae: "No. Penflow AI Word v3.1.18 is a completely self-contained desktop studio with a 31 MB ultra-light installer (including all 34 human bilingual tutorial voices). It installs in seconds and runs smoothly even on older 4 GB RAM Windows laptops — no heavy 4 GB Office suite needed.",
+      ab: "না। Penflow AI Word v3.1.18 সম্পূর্ণ স্বয়ংসম্পূর্ণ ও মাত্র ৩১ MB হালকা ডেস্কটপ অ্যাপ (৩৪টি মানবিক বাংলা ও ইংরেজি টিউটোরিয়াল ভয়েসসহ)। এটি কয়েক সেকেন্ডেই ইনস্টল হয় এবং সাধারণ ৪ GB RAM ল্যাপটপেও দ্রুত চলে — কোনো ভারী ৪ GB অফিস প্যাকেজের প্রয়োজন নেই।"
     },
     {
       qe: "Can I explore the real Penflow interface before downloading?",
       qb: "ডাউনলোড করার আগেই কি আসল Penflow ইন্টারফেস চালিয়ে দেখা যাবে?",
-      ae: "Yes! Scroll to the Live Penflow Studio section on this page (or open the full v3.1.0 Live Web App at /app/) to explore the real ribbon, 15-step human-voiced tour, 56 templates, and live API-key AI generation right in your browser.",
-      ab: "হ্যাঁ! এই পেজের লাইভ Penflow স্টুডিও অংশে (অথবা পূর্ণাঙ্গ v3.1.0 লাইভ ওয়েব অ্যাপ /app/-এ) সরাসরি ব্রাউজারেই আসল রিবন, ১৫-ধাপের মানবিক ভয়েস ট্যুর, ৫৬টি টেমপ্লেট এবং নিজের API Key দিয়ে লাইভ AI জেনারেশন চালিয়ে দেখতে পারবেন।"
+      ae: "Yes! Scroll to the Live Penflow Studio section on this page (or open the full v3.1.18 Live Web App at /app/) to explore the real ribbon, 15-step human-voiced tour, 56 templates, and live API-key AI generation right in your browser.",
+      ab: "হ্যাঁ! এই পেজের লাইভ Penflow স্টুডিও অংশে (অথবা পূর্ণাঙ্গ v3.1.18 লাইভ ওয়েব অ্যাপ /app/-এ) সরাসরি ব্রাউজারেই আসল রিবন, ১৫-ধাপের মানবিক ভয়েস ট্যুর, ৫৬টি টেমপ্লেট এবং নিজের API Key দিয়ে লাইভ AI জেনারেশন চালিয়ে দেখতে পারবেন।"
     },
     {
       qe: "Will exported Word (.docx) files keep Bangla fonts, MCQ columns, and math equations?",
-      qb: "এক্সপোর্ট করা .docx ফাইল কি Microsoft Word-এ ব���ংলা ফন্ট, MCQ কলাম ও গণিত সমীকরণসহ ঠিক থাকবে?",
+      qb: "এক্সপোর্ট করা .docx ফাইল কি Microsoft Word-এ বাংলা ফন্ট, MCQ কলাম ও গণিত সমীকরণসহ ঠিক থাকবে?",
       ae: "Yes. Penflow saves clean standard Word (.docx) files with SolaimanLipi for Bangla, Times New Roman for English, real editable math equations, and tidy borderless MCQ columns so your documents open identically in Microsoft Word and print cleanly to PDF.",
       ab: "হ্যাঁ। Penflow স্ট্যান্ডার্ড .docx ফরম্যাটে বাংলা SolaimanLipi, ইংরেজি Times New Roman, আসল এডিটেবল গণিত সমীকরণ এবং বর্ডারলেস MCQ কলাম সেভ করে, ফলে Microsoft Word-এ হুবহু একইভাবে খোলে ও প্রিন্ট হয়।"
     },
     {
       qe: "Can I use Penflow AI Word without paying for an API key or monthly subscription?",
       qb: "পেইড API Key বা মাসিক সাবস্ক্রিপশন ছাড়াই কি Penflow ব্যবহার করা যাবে?",
-      ae: "Yes. The full desktop Word editor works 100% locally. For AI writing and scanning, you can use the built-in Google AI Studio Browser Bridge (with multi-account rotation), plug in your own Gemini/ChatGPT/Claude/DeepSeek key, run 100% offline Ollama, or choose an affordable Penflow Cloud plan in BDT.",
-      ab: "হ্যাঁ। ওয়ার্ড এডিটর সম্পূর্ণ অফলাইনে ফ্রি চলে। আর AI-এর জন্য বিল্ট-ইন Google AI Studio ব্রাউজার ব্রিজ, নিজের API Key, ১০০% অফলাইন Ollama অথবা সাশ্রয়ী টাকায় Penflow Cloud প্ল্যান ব্যবহার করতে পারবেন।"
+      ae: "Yes. The full desktop Word editor works 100% locally. For AI writing and scanning, you can use the built-in 3-Tier Bridge (Flow / Front / Depth with multi-account rotation), plug in your own API key, run 100% offline Ollama, or choose an affordable Penflow Cloud plan in BDT.",
+      ab: "হ্যাঁ। ওয়ার্ড এডিটর সম্পূর্ণ অফলাইনে ফ্রি চলে। আর AI-এর জন্য বিল্ট-ইন ৩-স্তরের ব্রিজ (Flow / Front / Depth), নিজের API Key, ১০০% অফলাইন Ollama অথবা সাশ্রয়ী টাকায় Penflow Cloud প্ল্যান ব্যবহার করতে পারবেন।"
     },
     {
       qe: "What is a .pfd file and how does instant Windows folder preview work?",

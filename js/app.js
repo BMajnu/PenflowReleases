@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Penflow AI Word v3.1.0 — Official Website Interactive Controller
+   Penflow AI Word v3.1.18 — Official Website Interactive Controller
    TechZone IT · Continuous Motion Graph Hero & Scroll-Reactive Live UI Stage
    ========================================================================== */
 
@@ -37,8 +37,8 @@
       titleBn: "ইংরেজি প্রথম পত্র — দাখিল নবম বার্ষিক পরীক্ষা",
       metaEn: "Phone Camera Photo → Print-Ready 2-Column Word Paper · Times New Roman & Clean Comprehension/MCQ Tables",
       metaBn: "ফোনের ক্যামেরা ছবি → প্রিন্ট-রেডি ২-কলাম ওয়ার্ড প্রশ্নপত্র · Times New Roman ও নিখুঁত প্যাসেজ/MCQ ফরম্যাটিং",
-      scanSrc: "assets/compare/english_1st_scan.jpg",
-      docSrc: "assets/compare/english_1st_doc.jpg"
+      scanSrc: "assets/compare/english_1st_scan.webp",
+      docSrc: "assets/compare/english_1st_doc.webp"
     },
     {
       id: "bangla_agri",
@@ -48,8 +48,8 @@
       titleBn: "অষ্টম শ্রেণি কৃষি শিক্ষা — সৃজনশীল ও বহুনির্বাচনি প্রশ্নপত্র",
       metaEn: "Skewed Phone Photo → Crisp SolaimanLipi Word Document · Borderless (ক)(খ)(গ)(ঘ) MCQ Columns & Proper Headers",
       metaBn: "ফোনে তোলা বাঁকা ছবি → ঝকঝকে SolaimanLipi ওয়ার্ড ডকুমেন্ট · বর্ডারলেস (ক)(খ)(গ)(ঘ) MCQ কলাম ও প্রিন্ট-রেডি হেডার",
-      scanSrc: "assets/compare/bangla_agri_scan.jpg",
-      docSrc: "assets/compare/bangla_agri_doc.jpg"
+      scanSrc: "assets/compare/bangla_agri_scan.webp",
+      docSrc: "assets/compare/bangla_agri_doc.webp"
     },
     {
       id: "arabic_2nd",
@@ -59,8 +59,8 @@
       titleBn: "দাখিল অষ্টম শ্রেণি — আরবি দ্বিতীয় পত্র (ডান-থেকে-বাম RTL)",
       metaEn: "Hand-Marked Arabic Sheet → Native Bi-Directional Arabic + Bangla Exam Paper · Crisp Amiri Typography",
       metaBn: "হাতে দাগানো আরবি পৃষ্ঠা → নিখুঁত আরবি (RTL) ও বাংলা মিশ্র প্রশ্নপত্র · স্পষ্ট Amiri ও SolaimanLipi ফন্ট",
-      scanSrc: "assets/compare/arabic_2nd_scan.jpg",
-      docSrc: "assets/compare/arabic_2nd_doc.jpg"
+      scanSrc: "assets/compare/arabic_2nd_scan.webp",
+      docSrc: "assets/compare/arabic_2nd_doc.webp"
     },
     {
       id: "math_9_10",
@@ -70,8 +70,8 @@
       titleBn: "নবম-দশম শ্রেণি গণিত — নেটিভ OMML সমীকরণ ও জ্যামিতি",
       metaEn: "Printed/Handwritten Math Equations → Editable Microsoft Word OMML Formulas (Fractions, Roots, Powers & Angles)",
       metaBn: "গণিতের জটিল সমীকরণ স্ক্যান → সরাসরি এডিটযোগ্য MS Word OMML ফর্মুলা (ভগ্নাংশ, বর্গমূল, ঘাত ও জ্যামিতি)",
-      scanSrc: "assets/compare/math_9_10_scan.jpg",
-      docSrc: "assets/compare/math_9_10_doc.jpg"
+      scanSrc: "assets/compare/math_9_10_scan.webp",
+      docSrc: "assets/compare/math_9_10_doc.webp"
     },
     {
       id: "arabic_1st",
@@ -81,8 +81,8 @@
       titleBn: "দাখিল নবম শ্রেণি — আরবি প্রথম পত্র (স্ক্যান থেকে ওয়ার্ড)",
       metaEn: "CamScanner Page → Clean Multi-Section Arabic & Bangla Question Paper · Ready for Instant Printing",
       metaBn: "ক্যামস্ক্যানার ছবি → পরিচ্ছন্ন আরবি ও বাংলা প্রশ্নপত্র · এক ক্লিকেই প্রিন্ট ও .DOCX এক্সপোর্টের উপযোগী",
-      scanSrc: "assets/compare/arabic_1st_scan.jpg",
-      docSrc: "assets/compare/arabic_1st_doc.jpg"
+      scanSrc: "assets/compare/arabic_1st_scan.webp",
+      docSrc: "assets/compare/arabic_1st_doc.webp"
     },
     {
       id: "bangla_class3",
@@ -92,8 +92,8 @@
       titleBn: "তৃতীয় শ্রেণি বাংলা বার্ষিক পরীক্ষা — সুন্দর ২-কলাম লেআউট",
       metaEn: "Phone Photo Scan → Organized Bangla Question Sheet with Structured Marks Alignment & Zero Broken Conjuncts",
       metaBn: "ফোনের স্ক্যান ছবি → সুবিন্যস্ত নম্বর বণ্টন ও যুক্তবর্ণে শূন্য ত্রুটিসহ প্রিন্ট-রেডি বাংলা প্রশ্নপত্র",
-      scanSrc: "assets/compare/bangla_class3_scan.jpg",
-      docSrc: "assets/compare/bangla_class3_doc.jpg"
+      scanSrc: "assets/compare/bangla_class3_scan.webp",
+      docSrc: "assets/compare/bangla_class3_doc.webp"
     }
   ];
 
@@ -103,23 +103,27 @@
     en: {
       navStudio: "Live UI",
       navSamples: "56 Samples",
-      navSpeed: "31.1 MB Speed",
+      navSpeed: "31 MB Speed",
       navFeatures: "Features",
       navCompare: "Compare",
       navPricing: "Pricing",
       navFaq: "FAQ",
       navLiveApp: "Live Web App ↗",
       navDownload: "Download",
-      heroPill: "All-in-One AI Word Studio for Windows & Web · Opens in Under 1 Second",
-      heroTitle: "The <span class=\"text-gradient\">31.1 MB AI Word Studio</span> Built for Bangla, Arabic &amp; Precision Publishing",
+      heroPill: "v3.1.18 · Windows PC, Microsoft Store, Android & Web · Opens in < 1s",
+      heroTitle: "The <span class=\"text-gradient\">31 MB AI Word Studio</span> Built for Bangla, Arabic &amp; Precision Publishing",
       heroSubtitle: "Turn handwritten exam sheets, phone photos, voice dictation, or simple instructions into print-ready Microsoft Word & PDF documents — with zero 4 GB office bloat.",
-      heroPrimaryCta: "Download for PC (Windows · 30.9 MB)",
+      heroPrimaryCta: "Download for PC (Windows · 31 MB)",
       heroMobileCta: "Download for Mobile (Android APK)",
+      heroStoreCta: "Get on Microsoft Store ↗",
+      campaignBanner: "Launch Offer: Free & Unlimited Pro Unlocked Until January 1, 2027 — PC, Android & Web!",
+      footTerms: "Terms & Refund Policy",
+      footWhatsapp: "WhatsApp Support ↗",
       heroSecondaryCta: "Try Real Penflow UI Live",
       heroLiveAppCta: "Launch Live Web App ↗",
       heroSamplesCta: "Explore 56 Real Samples ↓",
       heroFullPreviewCta: "Launch Live Web App ↗",
-      metaSize: "31.1 MB Lightweight Footprint",
+      metaSize: "31 MB Lightweight Footprint",
       metaSpeed: "Instant Launch on Any Laptop",
       metaBridge: "3-Tier Bridge (Flow / Front / Depth) · Your Own AI Keys · 100% Offline AI",
       heroVideoCaption: "Background reel captured from real Penflow AI Word desktop screens",
@@ -127,13 +131,13 @@
       heroVideoPlay: "Play Reel",
       chipLeftTitle: "Flawless Bangla & Arabic",
       chipLeftSub: "SolaimanLipi · Times New Roman · RTL",
-      chipRightTitle: "31.1 MB Ultra-Light Studio",
+      chipRightTitle: "31 MB Ultra-Light Studio",
       chipRightSub: "Instant Launch · 34 Human Voices",
       chipMathTitle: "Complex Math & Diagrams",
       chipMathSub: "2-Column CQ/MCQ · Equations · Geometry",
       chipSamplesTitle: "56 Ready Work Samples",
       chipSamplesSub: "Open Any Sample in Full Web View",
-      windowBadge: "31.1 MB · Real Desktop UI",
+      windowBadge: "31 MB · Real Desktop UI",
       shotZoomHint: "Click to Zoom Full Resolution",
       openLiveAppMiniBtn: "Open Live App ↗",
       tryLiveMiniBtn: "Try Interactive UI ↓",
@@ -145,24 +149,24 @@
       kpiScripts: "BN · EN · AR · UR · HI",
       studioEyebrow: "Real Penflow UI · Live In Your Browser",
       studioTitle: "Explore the Real <span class=\"text-gradient\">Penflow AI Word Studio</span> Live",
-      studioSubtitle: "This is the genuine Penflow AI Word v3.1.0 Studio running live in your browser. Explore the 2-column Bangla Higher Math paper right here, or launch the dedicated Live Web App (/app/) to sign in with Google or your own API key and generate real documents online. 3-Tier Browser Bridge & offline Ollama run in the 31.1 MB Windows Desktop App.",
-      liveBarTitle: "Penflow AI Word v3.1.0 — Live Web Studio (/app/)",
+      studioSubtitle: "This is the genuine Penflow AI Word v3.1.18 Studio running live in your browser. Explore the 2-column Bangla Higher Math paper right here, or launch the dedicated Live Web App (/app/) to sign in with Google or your own API key and generate real documents online. 3-Tier Browser Bridge & offline Ollama run in the 31 MB Windows Desktop App.",
+      liveBarTitle: "Penflow AI Word v3.1.18 — Live Web Studio (/app/)",
       liveStatusIdle: "Ready to Launch Live UI",
       liveStatusLoading: "Loading Real Penflow UI…",
       liveStatusReady: "Live Interactive · Full API-Key Studio in /app/",
       liveOpenFull: "Open Live App (Sign In & API Key) ↗",
-      liveCoverBadge: "Genuine Penflow v3.1.0 Web Studio · Live API Key & Interactive Preview",
+      liveCoverBadge: "Genuine Penflow v3.1.18 Web Studio · Live API Key & Interactive Preview",
       liveCoverTitle: "Launch the Real Penflow Studio Right Here",
       liveCoverDesc: "Edit the real Bangla Higher Math exam paper live, switch Light & Dark themes, and test every ribbon tab — or open the dedicated Live Web App (/app/) to sign in and run real AI generation with your own Gemini, OpenAI, Claude, or DeepSeek API key.",
       liveLaunchBtn: "Start Live Interactive Preview",
       liveOpenTabBtn: "Launch Full Live App (/app/) ↗",
-      liveBootText: "Loading genuine Penflow AI Word v3.1.0 interface…",
+      liveBootText: "Loading genuine Penflow AI Word v3.1.18 interface…",
       liveShieldPrompt: "Click inside to interact with Penflow · Scroll freely past otherwise",
       liveInteractEnter: "Interact With UI",
       liveInteractExit: "Resume Page Scroll (Esc)",
       liveTip1: "Real Word Ribbon, Rulers, Styles & Higher Math Canvas",
       liveTip2: "Sign In & Generate Live With Your Own API Key in /app/",
-      liveTip3: "3-Tier Browser Bridge & Offline Ollama Require 31.1 MB Windows App",
+      liveTip3: "3-Tier Browser Bridge & Offline Ollama Require 31 MB Windows App",
       samplesEyebrow: "56 Real Codebase Templates · Complex Math & Full Web View",
       samplesTitle: "Complex Math Solutions & All <span class=\"text-gradient\">56 Real Work Samples</span>",
       samplesSubtitle: "Every sample below comes directly from the Penflow AI Word codebase — including 2-column Higher Math exam papers, physics derivations, OMR grids, research theses, and Bangladesh government & business documents. Click any card to open it live in Full Web View.",
@@ -174,8 +178,8 @@
       sampleModalNewTab: "Open in New Tab ↗",
       sampleModalEditLive: "Sign In & Edit in Live App ↗",
       sampleModalLoading: "Loading live Penflow document template in Full Web View…",
-      lightEyebrow: "31.1 MB Ultra-Light Footprint · Zero Bloat",
-      lightTitle: "Complete Power in <span class=\"text-gradient\">Just 31.1 MB</span> — Built for Real Speed",
+      lightEyebrow: "31 MB Ultra-Light Footprint · Zero Bloat",
+      lightTitle: "Complete Power in <span class=\"text-gradient\">Just 31 MB</span> — Built for Real Speed",
       lightSubtitle: "Stop waiting on 4 GB office installations that drag down your PC. Penflow installs in seconds, opens almost instantaneously, and glides smoothly through 100-page documents even on modest 4 GB RAM laptops.",
       fpTag: "SIZE & SPEED COMPARISON",
       fpHeading: "Over 125x Lighter Than Legacy Office Suites",
@@ -198,21 +202,21 @@
       scanTryLiveBtn: "Try Live Web Studio ↗",
       bento4Tag: "FREE AI FREEDOM · MULTI-PROVIDER POOL",
       bento4Title: "3-Tier Bridge, Your Own Keys, or 100% Offline AI",
-      bento4Desc: "Never get locked into $30/month AI paywalls. Run Gemini through the 3-tier Browser Bridge (Flow / Front / Depth) with multi-account rotation, plug in your own ChatGPT/Claude/DeepSeek/Groq keys, or switch to completely offline Ollama for confidential exam papers.",
+      bento4Desc: "Never get locked into $30/month AI paywalls. Run Penflow's 3-tier AI Bridge (Flow / Front / Depth) with multi-account rotation, plug in your own ChatGPT/Claude/DeepSeek/Groq keys, or switch to completely offline Ollama for confidential exam papers.",
       bento4Spec1K: "Bridge Mode",
       bento4Spec1V: "Flow / Front / Depth",
       bento4Spec2K: "Thinking Levels",
       bento4Spec3K: "Offline Privacy",
       featEyebrow: "Complete Capability Directory",
       featTitle: "All <span class=\"text-gradient\">36 Everyday Features</span>, Zero Fluff",
-      featSubtitle: "Everything included in Penflow AI Word v3.1.0 — filter by category or search in English or Bangla.",
+      featSubtitle: "Everything included in Penflow AI Word v3.1.18 — filter by category or search in English or Bangla.",
       cmpEyebrow: "Transparent 18-Point Comparison",
       cmpTitle: "How Penflow Compares Across <span class=\"text-gradient\">18 Real Tasks</span>",
       cmpSubtitle: "Side-by-side comparison against Microsoft Word, Google Docs, and LibreOffice / WPS Office.",
       thCapability: "Capability",
       tourEyebrow: "Built-In 15-Step Human-Voiced Live Tour",
       tourTitle: "Master the Entire Studio in <span class=\"text-gradient\">15 Guided Steps</span>",
-      tourSubtitle: "Penflow v3.1.0 includes a redesigned 15-step interactive bilingual walkthrough with 34 natural human Bangla & English voices so any teacher, typist, or team learns in minutes.",
+      tourSubtitle: "Penflow v3.1.18 includes a redesigned 15-step interactive bilingual walkthrough with 34 natural human Bangla & English voices so any teacher, typist, or team learns in minutes.",
       priceEyebrow: "Transparent Local Pricing",
       priceTitle: "Simple BDT Plans, <span class=\"text-gradient\">15% Off Yearly</span>",
       priceSubtitle: "Use the full desktop Word editor, 3-tier Browser Bridge, your own AI keys, and offline Ollama freely — or unlock Penflow Cloud daily token quotas (30K / 100K / Unlimited), diagram studio, and priority speed with bKash, Nagad, Rocket, Upay, or Bank transfer.",
@@ -223,9 +227,9 @@
       gwSub: "Merchant: TechZone IT (01796072129) · Dutch Bangla Bank LTD · Bangla QR",
       faqEyebrow: "Frequently Asked Questions",
       faqTitle: "Everything You Need to <span class=\"text-gradient\">Get Started</span>",
-      ctaTitle: "Upgrade Your Document Workflow to <span class=\"text-gradient\">31.1 MB Effortless Speed</span>",
+      ctaTitle: "Upgrade Your Document Workflow to <span class=\"text-gradient\">31 MB Effortless Speed</span>",
       ctaSubtitle: "Install in seconds, explore the live studio right now, or launch your next exam paper, book, or report with zero office bloat.",
-      footerDesc: "Ultra-light 31.1 MB AI word processor and document studio built by TechZone IT for effortless Bangla, English, and Arabic publishing.",
+      footerDesc: "Ultra-light 31 MB AI word processor and document studio built by TechZone IT for effortless Bangla, English, and Arabic publishing.",
       footProd: "Product",
       footRes: "Resources",
       footReleases: "PC Windows Installer",
@@ -233,32 +237,36 @@
       footPrivacy: "Privacy Policy",
       footContact: "TechZone IT Contact",
       footAddress: "Station Road, Aditmari, Lalmonirhat, Bangladesh",
-      footRight: "30.9 MB Ultra-Light Studio · Built in Bangladesh",
+      footRight: "31 MB Ultra-Light Studio · Built in Bangladesh",
       modalTitle: "Download & Activate Penflow AI Word",
-      modalDlBtn: "Download for PC (Windows · 30.9 MB)",
+      modalDlBtn: "Download for PC (Windows · 31 MB)",
       modalDlAndroidBtn: "Download for Mobile (Android APK)",
       modalPayNote: "After sending your plan amount, submit the Transaction ID inside Penflow AI Word → Profile → Subscription & Upgrade, or contact TechZone IT at 01796072129 / 01717444557."
     },
     bn: {
       navStudio: "লাইভ UI",
       navSamples: "৫৬টি স্যাম্পল",
-      navSpeed: "৩১.১ MB গতি",
+      navSpeed: "৩১ MB গতি",
       navFeatures: "ফিচারসমূহ",
       navCompare: "তুলনা",
       navPricing: "মূল্য",
       navFaq: "প্রশ্নোত্তর",
       navLiveApp: "লাইভ ওয়েব অ্যাপ ↗",
       navDownload: "ডাউনলোড",
-      heroPill: "উইন্ডোজ ও ওয়েবের অল-ইন-ওয়ান AI ওয়ার্ড স্টুডিও · ১ সেকেন্ডের কমে চালু",
-      heroTitle: "মাত্র <span class=\"text-gradient\">৩১.১ MB হালকা AI ওয়ার্ড স্টুডিও</span> — বাংলা, আরবি ও নিখুঁত প্রকাশনায়",
+      heroPill: "v3.1.18 · উইন্ডোজ পিসি, Microsoft Store, Android ও ওয়েব · ১ সেকেন্ডে চালু",
+      heroTitle: "মাত্র <span class=\"text-gradient\">৩১ MB হালকা AI ওয়ার্ড স্টুডিও</span> — বাংলা, আরবি ও নিখুঁত প্রকাশনায়",
       heroSubtitle: "হাতের লেখা প্রশ্নপত্র, ফোনের ছবি, ভয়েস টাইপিং বা সাধারণ নির্দেশ থেকে প্রিন্ট-রেডি MS Word ও PDF তৈরি করুন — কোনো ৪ GB ভারী অফিস ঝামেলা ছাড়াই।",
-      heroPrimaryCta: "পিসির জন্য ডাউনলোড (Windows · ৩০.৯ MB)",
+      heroPrimaryCta: "পিসির জন্য ডাউনলোড (Windows · ৩১ MB)",
       heroMobileCta: "মোবাইলের জন্য ডাউনলোড (Android APK)",
+      heroStoreCta: "Microsoft Store থেকে নিন ↗",
+      campaignBanner: "লঞ্চ অফার: ১ জানুয়ারি ২০২৭ পর্যন্ত সম্পূর্ণ ফ্রি ও আনলিমিটেড প্রো — পিসি, অ্যান্ড্রয়েড ও ওয়েব!",
+      footTerms: "ব্যবহারের শর্তাবলি ও রিফান্ড",
+      footWhatsapp: "WhatsApp সাপোর্ট ↗",
       heroSecondaryCta: "আসল Penflow UI লাইভ দেখুন",
       heroLiveAppCta: "লাইভ ওয়েব অ্যাপ চালু করুন ↗",
       heroSamplesCta: "৫৬টি আসল স্যাম্পল দেখুন ↓",
       heroFullPreviewCta: "লাইভ ওয়েব অ্যাপ চালু করুন ↗",
-      metaSize: "মাত্র ৩১.১ MB হালকা ফাইল",
+      metaSize: "মাত্র ৩১ MB হালকা ফাইল",
       metaSpeed: "যেকোনো ল্যাপটপে মুহূর্তেই চালু",
       metaBridge: "৩-স্তরের ব্রিজ (Flow / Front / Depth) · নিজের AI Key · ১০০% অফলাইন AI",
       heroVideoCaption: "ব্যাকগ্রাউন্ড ভিডিওটি আসল Penflow AI Word ডেস্কটপ স্ক্রিন থেকে তৈরি",
@@ -266,13 +274,13 @@
       heroVideoPlay: "ভিডিও চালান",
       chipLeftTitle: "১০০% নিখুঁত বাংলা ও আরবি",
       chipLeftSub: "SolaimanLipi · Times New Roman · আরবি RTL",
-      chipRightTitle: "মাত্র ৩১.১ MB হালকা স্টুডিও",
+      chipRightTitle: "মাত্র ৩১ MB হালকা স্টুডিও",
       chipRightSub: "মুহূর্তেই চালু · ৩৪টি মানবিক ভয়েস",
       chipMathTitle: "জটিল গণিত ও জ্যামিতি চিত্র",
       chipMathSub: "২-কলাম CQ/MCQ · সমীকরণ · ডায়াগ্রাম",
       chipSamplesTitle: "৫৬টি আসল কাজের স্যাম্পল",
       chipSamplesSub: "যেকোনো স্যাম্পল ফুল ওয়েব ভিউতে দেখুন",
-      windowBadge: "৩১.১ MB · আসল ডেস্কটপ UI",
+      windowBadge: "৩১ MB · আসল ডেস্কটপ UI",
       shotZoomHint: "বড় করে দেখতে ক্লিক করুন",
       openLiveAppMiniBtn: "লাইভ অ্যাপ খুলুন ↗",
       tryLiveMiniBtn: "লাইভ UI চালিয়ে দেখুন ↓",
@@ -284,24 +292,24 @@
       kpiScripts: "বাংলা · ইংরেজি · আরবি · উর্দু · হিন্দি",
       studioEyebrow: "আসল Penflow ইন্টারফেস · সরাসরি ব্রাউজারে",
       studioTitle: "লাইভ চালিয়ে দেখুন <span class=\"text-gradient\">আসল Penflow AI Word স্টুডিও</span>",
-      studioSubtitle: "এটি আসল Penflow AI Word v3.1.0 স্টুডিও যা সরাসরি আপনার ব্রাউজারে চলছে। এখানেই ২-কলাম উচ্চতর গণিত প্রশ্নপত্র দেখুন অথবা আলাদা লাইভ ওয়েব অ্যাপ (/app/)-এ Google বা নিজের API Key দিয়ে লগইন করে সরাসরি AI ডকুমেন্ট তৈরি করুন। ৩-স্তরের ব্রাউজার ব্রিজ ও অফলাইন Ollama ৩১.১ MB উইন্ডোজ ডেস্কটপ অ্যাপে কাজ করে।",
-      liveBarTitle: "Penflow AI Word v3.1.0 — লাইভ ওয়েব স্টুডিও (/app/)",
+      studioSubtitle: "এটি আসল Penflow AI Word v3.1.18 স্টুডিও যা সরাসরি আপনার ব্রাউজারে চলছে। এখানেই ২-কলাম উচ্চতর গণিত প্রশ্নপত্র দেখুন অথবা আলাদা লাইভ ওয়েব অ্যাপ (/app/)-এ Google বা নিজের API Key দিয়ে লগইন করে সরাসরি AI ডকুমেন্ট তৈরি করুন। ৩-স্তরের ব্রাউজার ব্রিজ ও অফলাইন Ollama ৩১ MB উইন্ডোজ ডেস্কটপ অ্যাপে কাজ করে।",
+      liveBarTitle: "Penflow AI Word v3.1.18 — লাইভ ওয়েব স্টুডিও (/app/)",
       liveStatusIdle: "লাইভ UI চালুর জন্য প্রস্তুত",
       liveStatusLoading: "আসল Penflow UI লোড হচ্ছে…",
       liveStatusReady: "লাইভ ইন্টারেক্টিভ · /app/-এ API Key স্টুডিও",
       liveOpenFull: "লাইভ অ্যাপ (লগইন ও API Key) ↗",
-      liveCoverBadge: "আসল Penflow v3.1.0 ওয়েব স্টুডিও · লাইভ API Key ও প্রিভিউ",
+      liveCoverBadge: "আসল Penflow v3.1.18 ওয়েব স্টুডিও · লাইভ API Key ও প্রিভিউ",
       liveCoverTitle: "এখানেই আসল Penflow স্টুডিও চালু করুন",
       liveCoverDesc: "সরাসরি ২-কলাম বাংলা উচ্চতর গণিত প্রশ্নপত্র এডিট করুন, লাইট/ডার্ক থিম বদলান — অথবা আলাদা লাইভ ওয়েব অ্যাপ (/app/)-এ লগইন করে নিজের Gemini, OpenAI, Claude বা DeepSeek API Key দিয়ে আসল AI ডকুমেন্ট তৈরি করুন।",
       liveLaunchBtn: "লাইভ ইন্টারেক্টিভ প্রিভিউ চালু করুন",
       liveOpenTabBtn: "পূর্ণাঙ্গ লাইভ অ্যাপ খুলুন (/app/) ↗",
-      liveBootText: "আসল Penflow AI Word v3.1.0 ইন্টারফেস লোড হচ্ছে…",
+      liveBootText: "আসল Penflow AI Word v3.1.18 ইন্টারফেস লোড হচ্ছে…",
       liveShieldPrompt: "Penflow ব্যবহার করতে ভেতরে ক্লিক করুন · নইলে পেজ স্বাভাবিকভাবে স্ক্রল হবে",
       liveInteractEnter: "UI ব্যবহার করুন",
       liveInteractExit: "পেজ স্ক্রলে ফিরুন (Esc)",
       liveTip1: "আসল ওয়ার্ড রিবন, রুলার, স্টাইল ও উচ্চতর গণিত ক্যানভাস",
       liveTip2: "/app/-এ লগইন ও নিজের API Key দিয়ে লাইভ AI জেনারেশন",
-      liveTip3: "৩-স্তরের ব্রাউজার ব্রিজ ও অফলাইন Ollama-এর জন্য ৩১.১ MB উইন্ডোজ অ্যাপ",
+      liveTip3: "৩-স্তরের ব্রাউজার ব্রিজ ও অফলাইন Ollama-এর জন্য ৩১ MB উইন্ডোজ অ্যাপ",
       samplesEyebrow: "কোডবেজের ৫৬টি আসল টেমপ্লেট · জটিল গণিত ও ফুল ওয়েব ভিউ",
       samplesTitle: "জটিল গাণিতিক সমাধান ও <span class=\"text-gradient\">৫৬টি আসল কাজের স্যাম্পল</span>",
       samplesSubtitle: "নিচের প্রতিটি স্যাম্পল সরাসরি আমাদের Penflow AI Word কোডবেজ থেকে নেওয়া — ২-কলাম উচ্চতর গণিত প্রশ্নপত্র, পদার্থবিজ্ঞান সমাধান, OMR শিট, গবেষণা প্রবন্ধ, সরকারি চিঠি ও ব্যবসায়িক দলিলসহ ৫৬টি টেমপ্লেট। যেকোনো কার্ডে ক্লিক করলেই ফুল ওয়েব ভিউতে সরাসরি খুলবে।",
@@ -313,8 +321,8 @@
       sampleModalNewTab: "নতুন ট্যাবে খুলুন ↗",
       sampleModalEditLive: "লগইন করে লাইভ অ্যাপে এডিট ↗",
       sampleModalLoading: "ফুল ওয়েব ভিউতে আসল Penflow ডকুমেন্ট টেমপ্লেট লোড হচ্ছে…",
-      lightEyebrow: "মাত্র ৩১.১ MB হালকা · কোনো ভারী ঝামেলা নেই",
-      lightTitle: "সব ক্ষমতা মাত্র <span class=\"text-gradient\">৩১.১ MB হালকা অ্যাপে</span> — বাস্তব গতির জন্য তৈরি",
+      lightEyebrow: "মাত্র ৩১ MB হালকা · কোনো ভারী ঝামেলা নেই",
+      lightTitle: "সব ক্ষমতা মাত্র <span class=\"text-gradient\">৩১ MB হালকা অ্যাপে</span> — বাস্তব গতির জন্য তৈরি",
       lightSubtitle: "৪ GB ভারী অফিস ইনস্টলের অপেক্ষা আর নয়। Penflow কয়েক সেকেন্ডে ইনস্টল হয়, চোখের পলকে চালু হয় এবং সাধারণ ৪ GB RAM ল্যাপটপেও ১০০ পেজের ফাইল মাখনের মতো চলে।",
       fpTag: "সাইজ ও গতির তুলনা",
       fpHeading: "প্রচলিত ভারী অফিস সফটওয়্যারের চেয়ে ১২৫ গুণের বেশি হালকা",
@@ -344,14 +352,14 @@
       bento4Spec3K: "অফলাইন প্রাইভেসি",
       featEyebrow: "সম্পূর্ণ ফিচার ডিরেক্টরি",
       featTitle: "এক নজরে <span class=\"text-gradient\">৩৬টি কার্যকরী ফিচার</span>",
-      featSubtitle: "Penflow AI Word v3.1.0-এর সব সুবিধা — ক্যাটাগরি বেছে নিন অথবা বাংলা/ইংরেজিতে খুঁজুন।",
+      featSubtitle: "Penflow AI Word v3.1.18-এর সব সুবিধা — ক্যাটাগরি বেছে নিন অথবা বাংলা/ইংরেজিতে খুঁজুন।",
       cmpEyebrow: "স্বচ্ছ ১৮-পয়েন্ট তুলনা",
       cmpTitle: "বাস্তব <span class=\"text-gradient\">১৮টি কাজে</span> অন্যদের তুলনায় Penflow",
       cmpSubtitle: "Microsoft Word, Google Docs এবং LibreOffice / WPS Office-এর সাথে সরাসরি তুলনা।",
       thCapability: "সুবিধা / ফিচার",
       tourEyebrow: "বিল্ট-ইন ১৫-ধাপের মানবিক ভয়েস ট্যুর",
       tourTitle: "মাত্র <span class=\"text-gradient\">১৫টি সহজ ধাপে</span> পুরো স্টুডিও শিখুন",
-      tourSubtitle: "Penflow v3.1.0-এ রয়েছে ৩৪টি স্বাভাবিক মানবিক বাংলা ও ইংরেজি ভয়েস নির্দেশনাসহ ১৫-ধাপের ইন্টারেক্টিভ গাইড — শিক্ষক, কম্পোজার বা যেকোনো টিম কয়েক মিনিটেই শিখে ফেলবে।",
+      tourSubtitle: "Penflow v3.1.18-এ রয়েছে ৩৪টি স্বাভাবিক মানবিক বাংলা ও ইংরেজি ভয়েস নির্দেশনাসহ ১৫-ধাপের ইন্টারেক্টিভ গাইড — শিক্ষক, কম্পোজার বা যেকোনো টিম কয়েক মিনিটেই শিখে ফেলবে।",
       priceEyebrow: "সহজ ও সাশ্রয়ী দেশি মূল্য",
       priceTitle: "টাকায় সহজ প্ল্যান, <span class=\"text-gradient\">বাৎসরিক ১৫% ছাড়</span>",
       priceSubtitle: "মূল ওয়ার্ড এডিটর, ৩-স্তরের ব্রাউজার ব্রিজ, নিজের AI Key এবং অফলাইন Ollama সম্পূর্ণ ফ্রি — আর Penflow Cloud দৈনিক টোকেন কোটা (30K / 100K / Unlimited) নিতে বিকাশ, নগদ, রকেট, উপায় বা ব্যাংকে সহজ পেমেন্ট।",
@@ -362,9 +370,9 @@
       gwSub: "মার্চেন্ট: টেকজোন আইটি (01796072129) · ডাচ-বাংলা ব্যাংক · বাংলা QR",
       faqEyebrow: "সাধারণ প্রশ্নোত্তর",
       faqTitle: "শুরু করার আগে <span class=\"text-gradient\">জেনে নিন সবকিছু</span>",
-      ctaTitle: "ডকুমেন্টের কাজে আনুন <span class=\"text-gradient\">৩১.১ MB হালকা গতি</span>",
+      ctaTitle: "ডকুমেন্টের কাজে আনুন <span class=\"text-gradient\">৩১ MB হালকা গতি</span>",
       ctaSubtitle: "কয়েক সেকেন্ডে ইনস্টল করুন, এখনই লাইভ স্টুডিও চালিয়ে দেখুন অথবা ভারী অফিস ছাড়াই প্রশ্নপত্র, বই ও রিপোর্ট তৈরি করুন।",
-      footerDesc: "বাংলা, ইংরেজি ও আরবি প্রকাশনার জন্য টেকজোন আইটি নির্মিত মাত্র ৩১.১ MB হালকা AI ওয়ার্ড প্রসেসর ও ডকুমেন্ট স্টুডিও।",
+      footerDesc: "বাংলা, ইংরেজি ও আরবি প্রকাশনার জন্য টেকজোন আইটি নির্মিত মাত্র ৩১ MB হালকা AI ওয়ার্ড প্রসেসর ও ডকুমেন্ট স্টুডিও।",
       footProd: "প্রোডাক্ট",
       footRes: "রিসোর্স",
       footReleases: "পিসি উইন্ডোজ ইনস্টলার",
@@ -372,9 +380,9 @@
       footPrivacy: "গোপনীয়তা নীতি",
       footContact: "টেকজোন আইটি যোগাযোগ",
       footAddress: "স্টেশন রোড, আদিতমারী, লালমনিরহাট, বাংলাদেশ",
-      footRight: "৩০.৯ MB হালকা স্টুডিও · বাংলাদেশে তৈরি",
+      footRight: "৩১ MB হালকা স্টুডিও · বাংলাদেশে তৈরি",
       modalTitle: "Penflow AI Word ডাউনলোড ও অ্যাক্টিভেশন",
-      modalDlBtn: "পিসি ডাউনলোড (Windows · ৩০.৯ MB)",
+      modalDlBtn: "পিসি ডাউনলোড (Windows · ৩১ MB)",
       modalDlAndroidBtn: "মোবাইল ডাউনলোড (Android APK)",
       modalPayNote: "প্ল্যানের টাকা পাঠানোর পর Penflow AI Word → Profile → Subscription & Upgrade-এ ট্রানজেকশন আইডি দিন অথবা টেকজোন আইটিতে কল করুন: 01796072129 / 01717444557।"
     }
@@ -584,18 +592,9 @@
       }
     });
 
-    // Auto-boot genuine Penflow UI as soon as visitor scrolls near the stage
-    if (scene && "IntersectionObserver" in window) {
-      const autoBootObs = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            bootLiveStudio(false);
-            autoBootObs.disconnect();
-          }
-        });
-      }, { rootMargin: "340px 0px" });
-      autoBootObs.observe(scene);
-    }
+    // Click-to-Launch ONLY (no IntersectionObserver auto-boot):
+    // Prevents Googlebot from indexing WebGPU/WASM errors on the homepage AND prevents
+    // silent 28 MB WASM background downloads on mobile data while scrolling!
 
     // Scroll-reactive 3D stage perspective flattening smoothly into full focus
     const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -622,7 +621,7 @@
     }
   }
 
-  /* 4. 31.1 MB Footprint Bars & Workflow Cards */
+  /* 4. 31 MB Footprint Bars & Workflow Cards */
   function renderFootprintAndWorkflows() {
     const barsEl = $("footprintBars");
     const wfEl = $("workflowCardsGrid");
@@ -832,8 +831,8 @@
     if (badge) badge.textContent = `${pick(plan.nameEn, plan.nameBn)} · ${price}`;
     if (sub) {
       sub.textContent = pick(
-        "Download the official Penflow AI Word v3.1.0 app for Windows PC (30.9 MB) or Android Mobile (APK) below. To activate Penflow Cloud daily token quotas, send your plan fee to any verified TechZone IT account:",
-        "নিচ থেকে অফিসিয়াল Penflow AI Word v3.1.0 অ্যাপ — পিসি (Windows · ৩০.৯ MB) অথবা মোবাইল (Android APK) ডাউনলোড করুন। Penflow Cloud দৈনিক টোকেন সাবস্ক্রিপশন অ্যাক্টিভেট করতে টেকজোন আইটির ভেরিফায়েড অ্যাকাউন্টে ফি পাঠান:"
+        "Download the official Penflow AI Word v3.1.18 app for Windows PC (31 MB) or Android Mobile (APK) below. To activate Penflow Cloud daily token quotas, send your plan fee to any verified TechZone IT account:",
+        "নিচ থেকে অফিসিয়াল Penflow AI Word v3.1.18 অ্যাপ — পিসি (Windows · ৩১ MB) অথবা মোবাইল (Android APK) ডাউনলোড করুন। Penflow Cloud দৈনিক টোকেন সাবস্ক্রিপশন অ্যাক্টিভেট করতে টেকজোন আইটির ভেরিফায়েড অ্যাকাউন্টে ফি পাঠান:"
       );
     }
     if (payGrid) {
@@ -1324,12 +1323,34 @@
       });
     });
 
-    const dlBase = `${DATA.meta.repoUrl}/releases/download/v${DATA.meta.version}/`;
-    const winUrl = dlBase + (DATA.meta.installerFile || "Penflow-AI-Word-Setup-3.1.0.exe");
-    const apkUrl = dlBase + (DATA.meta.androidApkFile || "Penflow-AI-Word-v3.1.0-android-release.apk");
+    const dlBase = `${DATA.meta.repoUrl}/releases/latest/download/`;
+    const winUrl = dlBase + (DATA.meta.installerFile || "Penflow-AI-Word-Setup-3.1.18.exe");
+    const apkUrl = dlBase + (DATA.meta.androidApkFile || "Penflow-AI-Word-v3.1.18-android-release.apk");
+    const trackPenflowEvent = (eventName, params) => {
+      try {
+        if (typeof window.gtag === "function") window.gtag("event", eventName, params || {});
+        if (typeof window.fbq === "function") {
+          const fbEvent = /download|store/i.test(eventName) ? "Lead" : "ViewContent";
+          window.fbq("track", fbEvent, Object.assign({ content_name: eventName }, params || {}));
+        }
+        if (typeof window.clarity === "function") window.clarity("set", "last_action", eventName);
+      } catch (_) {}
+    };
+    window.__penflowTrack = trackPenflowEvent;
     document.querySelectorAll("[data-download-target]").forEach(el => {
       const target = el.getAttribute("data-download-target");
       el.setAttribute("href", target === "android" ? apkUrl : winUrl);
+      el.addEventListener("click", () => {
+        trackPenflowEvent(target === "android" ? "android_apk_download" : "windows_exe_download", {
+          version: DATA.meta.version,
+          platform: target || "windows"
+        });
+      });
+    });
+    document.querySelectorAll("[data-track-event]").forEach(el => {
+      el.addEventListener("click", () => {
+        trackPenflowEvent(el.getAttribute("data-track-event"), { version: DATA.meta.version });
+      });
     });
 
     document.querySelectorAll("[data-open-modal]").forEach(btn => {
@@ -1361,7 +1382,8 @@
   document.addEventListener("DOMContentLoaded", () => {
     try {
       const urlLang = new URLSearchParams(window.location.search).get("lang");
-      if (urlLang && urlLang.toLowerCase().startsWith("bn")) {
+      const defaultLang = window.__PENFLOW_DEFAULT_LANG__ || "";
+      if ((urlLang && urlLang.toLowerCase().startsWith("bn")) || defaultLang === "bn") {
         state.lang = "bn";
         document.documentElement.lang = "bn";
         document.querySelectorAll(".lang-btn").forEach(b => {
@@ -1369,6 +1391,24 @@
           b.classList.toggle("active", active);
           b.setAttribute("aria-pressed", String(active));
         });
+      }
+    } catch (_) {}
+    // Lazy-start hero background reel ONLY on desktop (>= 900px) after first paint so mobile & LCP stay fast
+    try {
+      const bgVideo = $("heroBgVideo");
+      const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (bgVideo && !reduced && window.innerWidth >= 900) {
+        const startReel = () => {
+          if (!state.heroVideoPaused && bgVideo.readyState === 0) {
+            bgVideo.preload = "metadata";
+            bgVideo.play().catch(() => {});
+          }
+        };
+        if ("requestIdleCallback" in window) {
+          window.requestIdleCallback(startReel, { timeout: 2200 });
+        } else {
+          setTimeout(startReel, 1400);
+        }
       }
     } catch (_) {}
     renderMarquee();
