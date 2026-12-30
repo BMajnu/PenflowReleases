@@ -1,0 +1,17 @@
+{
+  "name": "TechZone Admin — Master Control Plane",
+  "short_name": "TZ Admin",
+  "description": "Centralized multi-app Master Admin Control Plane for Penflow AI Word and the TechZone IT suite.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#4F46E5",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
