@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Penflow AI Word v3.5.0 — Official Website Interactive Controller
+   Penflow AI Word v3.5.1 — Official Website Interactive Controller
    TechZone IT · Continuous Motion Graph Hero & Scroll-Reactive Live UI Stage
    ========================================================================== */
 
@@ -110,7 +110,7 @@
       navFaq: "FAQ",
       navLiveApp: "Live Web App ↗",
       navDownload: "Download",
-      heroPill: "v3.5.0 · Windows PC, Microsoft Store, Android & Web · Opens in < 1s",
+      heroPill: "v3.5.1 · Windows PC, Microsoft Store, Android & Web · Opens in < 1s",
       heroTitle: "The <span class=\"text-gradient\">31 MB AI Word Studio</span> Built for Bangla, Arabic &amp; Precision Publishing",
       heroSubtitle: "Turn handwritten exam sheets, phone photos, voice dictation, or simple instructions into print-ready Microsoft Word & PDF documents — with zero 4 GB office bloat.",
       heroPrimaryCta: "Download for PC (Windows · 31 MB)",
@@ -149,18 +149,18 @@
       kpiScripts: "BN · EN · AR · UR · HI",
       studioEyebrow: "Real Penflow UI · Live In Your Browser",
       studioTitle: "Explore the Real <span class=\"text-gradient\">Penflow AI Word Studio</span> Live",
-      studioSubtitle: "This is the genuine Penflow AI Word v3.5.0 Studio running live in your browser. Explore the 2-column Bangla Higher Math paper right here, or launch the dedicated Live Web App (/app/) to sign in with Google or your own API key and generate real documents online. 3-Tier Browser Bridge & offline Ollama run in the 31 MB Windows Desktop App.",
-      liveBarTitle: "Penflow AI Word v3.5.0 — Live Web Studio (/app/)",
+      studioSubtitle: "This is the genuine Penflow AI Word v3.5.1 Studio running live in your browser. Explore the 2-column Bangla Higher Math paper right here, or launch the dedicated Live Web App (/app/) to sign in with Google or your own API key and generate real documents online. 3-Tier Browser Bridge & offline Ollama run in the 31 MB Windows Desktop App.",
+      liveBarTitle: "Penflow AI Word v3.5.1 — Live Web Studio (/app/)",
       liveStatusIdle: "Ready to Launch Live UI",
       liveStatusLoading: "Loading Real Penflow UI…",
       liveStatusReady: "Live Interactive · Full API-Key Studio in /app/",
       liveOpenFull: "Open Live App (Sign In & API Key) ↗",
-      liveCoverBadge: "Genuine Penflow v3.5.0 Web Studio · Live API Key & Interactive Preview",
+      liveCoverBadge: "Genuine Penflow v3.5.1 Web Studio · Live API Key & Interactive Preview",
       liveCoverTitle: "Launch the Real Penflow Studio Right Here",
       liveCoverDesc: "Edit the real Bangla Higher Math exam paper live, switch Light & Dark themes, and test every ribbon tab — or open the dedicated Live Web App (/app/) to sign in and run real AI generation with your own Gemini, OpenAI, Claude, or DeepSeek API key.",
       liveLaunchBtn: "Start Live Interactive Preview",
       liveOpenTabBtn: "Launch Full Live App (/app/) ↗",
-      liveBootText: "Loading genuine Penflow AI Word v3.5.0 interface…",
+      liveBootText: "Loading genuine Penflow AI Word v3.5.1 interface…",
       liveShieldPrompt: "Click inside to interact with Penflow · Scroll freely past otherwise",
       liveInteractEnter: "Interact With UI",
       liveInteractExit: "Resume Page Scroll (Esc)",
@@ -209,14 +209,14 @@
       bento4Spec3K: "Offline Privacy",
       featEyebrow: "Complete Capability Directory",
       featTitle: "All <span class=\"text-gradient\">36 Everyday Features</span>, Zero Fluff",
-      featSubtitle: "Everything included in Penflow AI Word v3.5.0 — filter by category or search in English or Bangla.",
+      featSubtitle: "Everything included in Penflow AI Word v3.5.1 — filter by category or search in English or Bangla.",
       cmpEyebrow: "Transparent 18-Point Comparison",
       cmpTitle: "How Penflow Compares Across <span class=\"text-gradient\">18 Real Tasks</span>",
       cmpSubtitle: "Side-by-side comparison against Microsoft Word, Google Docs, and LibreOffice / WPS Office.",
       thCapability: "Capability",
       tourEyebrow: "Built-In 15-Step Human-Voiced Live Tour",
       tourTitle: "Master the Entire Studio in <span class=\"text-gradient\">15 Guided Steps</span>",
-      tourSubtitle: "Penflow v3.5.0 includes a redesigned 15-step interactive bilingual walkthrough with 34 natural human Bangla & English voices so any teacher, typist, or team learns in minutes.",
+      tourSubtitle: "Penflow v3.5.1 includes a redesigned 15-step interactive bilingual walkthrough with 34 natural human Bangla & English voices so any teacher, typist, or team learns in minutes.",
       priceEyebrow: "Transparent Local Pricing",
       priceTitle: "Simple BDT Plans, <span class=\"text-gradient\">15% Off Yearly</span>",
       priceSubtitle: "Use the full desktop Word editor, 3-tier Browser Bridge, your own AI keys, and offline Ollama freely — or unlock Penflow Cloud daily token quotas (30K / 100K / Unlimited), diagram studio, and priority speed with bKash, Nagad, Rocket, Upay, or Bank transfer.",
@@ -253,7 +253,7 @@
       navFaq: "প্রশ্নোত্তর",
       navLiveApp: "লাইভ ওয়েব অ্যাপ ↗",
       navDownload: "ডাউনলোড",
-      heroPill: "v3.5.0 · উইন্ডোজ পিসি, Microsoft Store, Android ও ওয়েব · ১ সেকেন্ডে চালু",
+      heroPill: "v3.5.1 · উইন্ডোজ পিসি, Microsoft Store, Android ও ওয়েব · ১ সেকেন্ডে চালু",
       heroTitle: "মাত্র <span class=\"text-gradient\">৩১ MB হালকা AI ওয়ার্ড স্টুডিও</span> — বাংলা, আরবি ও নিখুঁত প্রকাশনায়",
       heroSubtitle: "হাতের লেখা প্রশ্নপত্র, ফোনের ছবি, ভয়েস টাইপিং বা সাধারণ নির্দেশ থেকে প্রিন্ট-রেডি MS Word ও PDF তৈরি করুন — কোনো ৪ GB ভারী অফিস ঝামেলা ছাড়াই।",
       heroPrimaryCta: "পিসির জন্য ডাউনলোড (Windows · ৩১ MB)",
@@ -292,18 +292,18 @@
       kpiScripts: "বাংলা · ইংরেজি · আরবি · উর্দু · হিন্দি",
       studioEyebrow: "আসল Penflow ইন্টারফেস · সরাসরি ব্রাউজারে",
       studioTitle: "লাইভ চালিয়ে দেখুন <span class=\"text-gradient\">আসল Penflow AI Word স্টুডিও</span>",
-      studioSubtitle: "এটি আসল Penflow AI Word v3.5.0 স্টুডিও যা সরাসরি আপনার ব্রাউজারে চলছে। এখানেই ২-কলাম উচ্চতর গণিত প্রশ্নপত্র দেখুন অথবা আলাদা লাইভ ওয়েব অ্যাপ (/app/)-এ Google বা নিজের API Key দিয়ে লগইন করে সরাসরি AI ডকুমেন্ট তৈরি করুন। ৩-স্তরের ব্রাউজার ব্রিজ ও অফলাইন Ollama ৩১ MB উইন্ডোজ ডেস্কটপ অ্যাপে কাজ করে।",
-      liveBarTitle: "Penflow AI Word v3.5.0 — লাইভ ওয়েব স্টুডিও (/app/)",
+      studioSubtitle: "এটি আসল Penflow AI Word v3.5.1 স্টুডিও যা সরাসরি আপনার ব্রাউজারে চলছে। এখানেই ২-কলাম উচ্চতর গণিত প্রশ্নপত্র দেখুন অথবা আলাদা লাইভ ওয়েব অ্যাপ (/app/)-এ Google বা নিজের API Key দিয়ে লগইন করে সরাসরি AI ডকুমেন্ট তৈরি করুন। ৩-স্তরের ব্রাউজার ব্রিজ ও অফলাইন Ollama ৩১ MB উইন্ডোজ ডেস্কটপ অ্যাপে কাজ করে।",
+      liveBarTitle: "Penflow AI Word v3.5.1 — লাইভ ওয়েব স্টুডিও (/app/)",
       liveStatusIdle: "লাইভ UI চালুর জন্য প্রস্তুত",
       liveStatusLoading: "আসল Penflow UI লোড হচ্ছে…",
       liveStatusReady: "লাইভ ইন্টারেক্টিভ · /app/-এ API Key স্টুডিও",
       liveOpenFull: "লাইভ অ্যাপ (লগইন ও API Key) ↗",
-      liveCoverBadge: "আসল Penflow v3.5.0 ওয়েব স্টুডিও · লাইভ API Key ও প্রিভিউ",
+      liveCoverBadge: "আসল Penflow v3.5.1 ওয়েব স্টুডিও · লাইভ API Key ও প্রিভিউ",
       liveCoverTitle: "এখানেই আসল Penflow স্টুডিও চালু করুন",
       liveCoverDesc: "সরাসরি ২-কলাম বাংলা উচ্চতর গণিত প্রশ্নপত্র এডিট করুন, লাইট/ডার্ক থিম বদলান — অথবা আলাদা লাইভ ওয়েব অ্যাপ (/app/)-এ লগইন করে নিজের Gemini, OpenAI, Claude বা DeepSeek API Key দিয়ে আসল AI ডকুমেন্ট তৈরি করুন।",
       liveLaunchBtn: "লাইভ ইন্টারেক্টিভ প্রিভিউ চালু করুন",
       liveOpenTabBtn: "পূর্ণাঙ্গ লাইভ অ্যাপ খুলুন (/app/) ↗",
-      liveBootText: "আসল Penflow AI Word v3.5.0 ইন্টারফেস লোড হচ্ছে…",
+      liveBootText: "আসল Penflow AI Word v3.5.1 ইন্টারফেস লোড হচ্ছে…",
       liveShieldPrompt: "Penflow ব্যবহার করতে ভেতরে ক্লিক করুন · নইলে পেজ স্বাভাবিকভাবে স্ক্রল হবে",
       liveInteractEnter: "UI ব্যবহার করুন",
       liveInteractExit: "পেজ স্ক্রলে ফিরুন (Esc)",
@@ -352,14 +352,14 @@
       bento4Spec3K: "অফলাইন প্রাইভেসি",
       featEyebrow: "সম্পূর্ণ ফিচার ডিরেক্টরি",
       featTitle: "এক নজরে <span class=\"text-gradient\">৩৬টি কার্যকরী ফিচার</span>",
-      featSubtitle: "Penflow AI Word v3.5.0-এর সব সুবিধা — ক্যাটাগরি বেছে নিন অথবা বাংলা/ইংরেজিতে খুঁজুন।",
+      featSubtitle: "Penflow AI Word v3.5.1-এর সব সুবিধা — ক্যাটাগরি বেছে নিন অথবা বাংলা/ইংরেজিতে খুঁজুন।",
       cmpEyebrow: "স্বচ্ছ ১৮-পয়েন্ট তুলনা",
       cmpTitle: "বাস্তব <span class=\"text-gradient\">১৮টি কাজে</span> অন্যদের তুলনায় Penflow",
       cmpSubtitle: "Microsoft Word, Google Docs এবং LibreOffice / WPS Office-এর সাথে সরাসরি তুলনা।",
       thCapability: "সুবিধা / ফিচার",
       tourEyebrow: "বিল্ট-ইন ১৫-ধাপের মানবিক ভয়েস ট্যুর",
       tourTitle: "মাত্র <span class=\"text-gradient\">১৫টি সহজ ধাপে</span> পুরো স্টুডিও শিখুন",
-      tourSubtitle: "Penflow v3.5.0-এ রয়েছে ৩৪টি স্বাভাবিক মানবিক বাংলা ও ইংরেজি ভয়েস নির্দেশনাসহ ১৫-ধাপের ইন্টারেক্টিভ গাইড — শিক্ষক, কম্পোজার বা যেকোনো টিম কয়েক মিনিটেই শিখে ফেলবে।",
+      tourSubtitle: "Penflow v3.5.1-এ রয়েছে ৩৪টি স্বাভাবিক মানবিক বাংলা ও ইংরেজি ভয়েস নির্দেশনাসহ ১৫-ধাপের ইন্টারেক্টিভ গাইড — শিক্ষক, কম্পোজার বা যেকোনো টিম কয়েক মিনিটেই শিখে ফেলবে।",
       priceEyebrow: "সহজ ও সাশ্রয়ী দেশি মূল্য",
       priceTitle: "টাকায় সহজ প্ল্যান, <span class=\"text-gradient\">বাৎসরিক ১৫% ছাড়</span>",
       priceSubtitle: "মূল ওয়ার্ড এডিটর, ৩-স্তরের ব্রাউজার ব্রিজ, নিজের AI Key এবং অফলাইন Ollama সম্পূর্ণ ফ্রি — আর Penflow Cloud দৈনিক টোকেন কোটা (30K / 100K / Unlimited) নিতে বিকাশ, নগদ, রকেট, উপায় বা ব্যাংকে সহজ পেমেন্ট।",
@@ -831,8 +831,8 @@
     if (badge) badge.textContent = `${pick(plan.nameEn, plan.nameBn)} · ${price}`;
     if (sub) {
       sub.textContent = pick(
-        "Download the official Penflow AI Word v3.5.0 app for Windows PC (31 MB) or Android Mobile (APK) below. To activate Penflow Cloud daily token quotas, send your plan fee to any verified TechZone IT account:",
-        "নিচ থেকে অফিসিয়াল Penflow AI Word v3.5.0 অ্যাপ — পিসি (Windows · ৩১ MB) অথবা মোবাইল (Android APK) ডাউনলোড করুন। Penflow Cloud দৈনিক টোকেন সাবস্ক্রিপশন অ্যাক্টিভেট করতে টেকজোন আইটির ভেরিফায়েড অ্যাকাউন্টে ফি পাঠান:"
+        "Download the official Penflow AI Word v3.5.1 app for Windows PC (31 MB) or Android Mobile (APK) below. To activate Penflow Cloud daily token quotas, send your plan fee to any verified TechZone IT account:",
+        "নিচ থেকে অফিসিয়াল Penflow AI Word v3.5.1 অ্যাপ — পিসি (Windows · ৩১ MB) অথবা মোবাইল (Android APK) ডাউনলোড করুন। Penflow Cloud দৈনিক টোকেন সাবস্ক্রিপশন অ্যাক্টিভেট করতে টেকজোন আইটির ভেরিফায়েড অ্যাকাউন্টে ফি পাঠান:"
       );
     }
     if (payGrid) {
@@ -1324,8 +1324,8 @@
     });
 
     const dlBase = `${DATA.meta.repoUrl}/releases/latest/download/`;
-    const winUrl = dlBase + (DATA.meta.installerFile || "Penflow-AI-Word-Setup-3.5.0.exe");
-    const apkUrl = dlBase + (DATA.meta.androidApkFile || "Penflow-AI-Word-v3.5.0-android-release.apk");
+    const winUrl = dlBase + (DATA.meta.installerFile || "Penflow-AI-Word-Setup-3.5.1.exe");
+    const apkUrl = dlBase + (DATA.meta.androidApkFile || "Penflow-AI-Word-v3.5.1-android-release.apk");
     const trackPenflowEvent = (eventName, params) => {
       try {
         if (typeof window.gtag === "function") window.gtag("event", eventName, params || {});

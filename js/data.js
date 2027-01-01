@@ -1,13 +1,13 @@
-// Penflow AI Word v3.5.0 — Bilingual Website Data (English & Bangla)
+// Penflow AI Word v3.5.1 — Bilingual Website Data (English & Bangla)
 // TechZone IT · https://techzoneit.top
 
 window.PENFLOW_DATA = {
   meta: {
     name: "Penflow AI Word",
-    version: "3.5.0",
-    installerFile: "Penflow-AI-Word-Setup-3.5.0.exe",
+    version: "3.5.1",
+    installerFile: "Penflow-AI-Word-Setup-3.5.1.exe",
     installerSizeMB: "31 MB",
-    androidApkFile: "Penflow-AI-Word-v3.5.0-android-release.apk",
+    androidApkFile: "Penflow-AI-Word-v3.5.1-android-release.apk",
     androidApkSizeMB: "41.3 MB",
     repoUrl: "https://github.com/BMajnu/PenflowReleases",
     releasesUrl: "https://github.com/BMajnu/PenflowReleases/releases",
@@ -412,14 +412,14 @@ window.PENFLOW_DATA = {
     {
       qe: "Does Penflow AI Word require Microsoft Word or extra software to run?",
       qb: "Penflow AI Word চালাতে কি Microsoft Word বা আলাদা কোনো সফটওয়্যার লাগে?",
-      ae: "No. Penflow AI Word v3.5.0 is a completely self-contained desktop studio with a 31 MB ultra-light installer (including all 34 human bilingual tutorial voices). It installs in seconds and runs smoothly even on older 4 GB RAM Windows laptops — no heavy 4 GB Office suite needed.",
-      ab: "না। Penflow AI Word v3.5.0 সম্পূর্ণ স্বয়ংসম্পূর্ণ ও মাত্র ৩১ MB হালকা ডেস্কটপ অ্যাপ (৩৪টি মানবিক বাংলা ও ইংরেজি টিউটোরিয়াল ভয়েসসহ)। এটি কয়েক সেকেন্ডেই ইনস্টল হয় এবং সাধারণ ৪ GB RAM ল্যাপটপেও দ্রুত চলে — কোনো ভারী ৪ GB অফিস প্যাকেজের প্রয়োজন নেই।"
+      ae: "No. Penflow AI Word v3.5.1 is a completely self-contained desktop studio with a 31 MB ultra-light installer (including all 34 human bilingual tutorial voices). It installs in seconds and runs smoothly even on older 4 GB RAM Windows laptops — no heavy 4 GB Office suite needed.",
+      ab: "না। Penflow AI Word v3.5.1 সম্পূর্ণ স্বয়ংসম্পূর্ণ ও মাত্র ৩১ MB হালকা ডেস্কটপ অ্যাপ (৩৪টি মানবিক বাংলা ও ইংরেজি টিউটোরিয়াল ভয়েসসহ)। এটি কয়েক সেকেন্ডেই ইনস্টল হয় এবং সাধারণ ৪ GB RAM ল্যাপটপেও দ্রুত চলে — কোনো ভারী ৪ GB অফিস প্যাকেজের প্রয়োজন নেই।"
     },
     {
       qe: "Can I explore the real Penflow interface before downloading?",
       qb: "ডাউনলোড করার আগেই কি আসল Penflow ইন্টারফেস চালিয়ে দেখা যাবে?",
-      ae: "Yes! Scroll to the Live Penflow Studio section on this page (or open the full v3.5.0 Live Web App at /app/) to explore the real ribbon, 15-step human-voiced tour, 56 templates, and live API-key AI generation right in your browser.",
-      ab: "হ্যাঁ! এই পেজের লাইভ Penflow স্টুডিও অংশে (অথবা পূর্ণাঙ্গ v3.5.0 লাইভ ওয়েব অ্যাপ /app/-এ) সরাসরি ব্রাউজারেই আসল রিবন, ১৫-ধাপের মানবিক ভয়েস ট্যুর, ৫৬টি টেমপ্লেট এবং নিজের API Key দিয়ে লাইভ AI জেনারেশন চালিয়ে দেখতে পারবেন।"
+      ae: "Yes! Scroll to the Live Penflow Studio section on this page (or open the full v3.5.1 Live Web App at /app/) to explore the real ribbon, 15-step human-voiced tour, 56 templates, and live API-key AI generation right in your browser.",
+      ab: "হ্যাঁ! এই পেজের লাইভ Penflow স্টুডিও অংশে (অথবা পূর্ণাঙ্গ v3.5.1 লাইভ ওয়েব অ্যাপ /app/-এ) সরাসরি ব্রাউজারেই আসল রিবন, ১৫-ধাপের মানবিক ভয়েস ট্যুর, ৫৬টি টেমপ্লেট এবং নিজের API Key দিয়ে লাইভ AI জেনারেশন চালিয়ে দেখতে পারবেন।"
     },
     {
       qe: "Will exported Word (.docx) files keep Bangla fonts, MCQ columns, and math equations?",

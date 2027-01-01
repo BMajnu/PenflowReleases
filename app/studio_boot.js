@@ -320,8 +320,8 @@ function showError(msg) {
 
 async function boot() {
   try {
-    const { default: init } = await import('./penflow_studio.js?v=3.5.0');
-    const wasmUrl = new URL('./penflow_studio_bg.wasm?v=3.5.0', import.meta.url);
+    const { default: init } = await import('./penflow_studio.js?v=3.5.1');
+    const wasmUrl = new URL('./penflow_studio_bg.wasm?v=3.5.1', import.meta.url);
     const response = await fetch(wasmUrl);
     if (!response.ok) {
       throw new Error(`Unable to load studio package (${response.status} ${response.statusText}).`);

@@ -1,6 +1,6 @@
 # Penflow AI Word — Official Website & Live Studio Preview
 
-Official website for **Penflow AI Word v3.5.0** (TechZone IT), featuring the cinematic motion hero, 31.1 MB ultra-light showcase, 56 real work samples & complex math viewer, redesigned 15-step bilingual human-voiced tutorial, and the standalone Live Penflow Web App (`/app/`).
+Official website for **Penflow AI Word v3.5.1** (TechZone IT), featuring the cinematic motion hero, 31.1 MB ultra-light showcase, 56 real work samples & complex math viewer, redesigned 15-step bilingual human-voiced tutorial, and the standalone Live Penflow Web App (`/app/`).
 
 ## Run Locally
 

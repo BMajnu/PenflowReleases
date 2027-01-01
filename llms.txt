@@ -1,4 +1,4 @@
-# Penflow AI Word v3.5.0
+# Penflow AI Word v3.5.1
 
 > Ultra-light 31 MB AI Word Processor & Document Studio for Windows (PC & Microsoft Store), Android Mobile, and Web (WebGPU/WebGL2), built by TechZone IT (Bangladesh) for flawless Bangla (Unicode + Bijoy/SutonnyMJ), English, Arabic RTL, Urdu, and Hindi publishing.
 
@@ -8,8 +8,8 @@
 - Live Web Studio (Browser App): https://penflowai.top/app/
 - Microsoft Store (Windows): https://apps.microsoft.com/detail/9nqp9fj5zwnt
 - Official GitHub Release Hub: https://github.com/BMajnu/PenflowReleases
-- Latest Windows Installer (v3.5.0): https://github.com/BMajnu/PenflowReleases/releases/latest/download/Penflow-AI-Word-Setup-3.5.0.exe
-- Latest Android APK (v3.5.0, ARM64): https://github.com/BMajnu/PenflowReleases/releases/latest/download/Penflow-AI-Word-v3.5.0-android-release.apk
+- Latest Windows Installer (v3.5.1): https://github.com/BMajnu/PenflowReleases/releases/latest/download/Penflow-AI-Word-Setup-3.5.1.exe
+- Latest Android APK (v3.5.1, ARM64): https://github.com/BMajnu/PenflowReleases/releases/latest/download/Penflow-AI-Word-v3.5.1-android-release.apk
 - Privacy Policy: https://penflowai.top/privacy.html
 - Terms & Refund Policy: https://penflowai.top/terms.html
 - Official Facebook Page: https://www.facebook.com/profile.php?id=61597537850907
